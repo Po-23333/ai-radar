@@ -2,325 +2,6 @@
  "messages": [
   {
    "channel": "main",
-   "date": "2026-11-01",
-   "id": "1566271875993047183",
-   "items": [
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 1.05,
-     "key": "gh:deepseek-ai/dsh-superagent-prototype",
-     "metric": 2747,
-     "relevance": 0.5,
-     "section": "big",
-     "source": "github",
-     "tags": [
-      "Agent/RAG"
-     ],
-     "title": "deepseek-ai/dsh-superagent-prototype",
-     "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-     "velocity": 3986.87
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 1.0,
-     "key": "hfp:2610.38568",
-     "metric": 69,
-     "relevance": 1.0,
-     "section": "big",
-     "source": "hf-paper",
-     "tags": [
-      "評測/幻覺"
-     ],
-     "title": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
-     "url": "https://huggingface.co/papers/2610.38568",
-     "velocity": 69.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.997,
-     "key": "gh:heydamir/unslop",
-     "metric": 3556,
-     "relevance": 0.0,
-     "section": "big",
-     "source": "github",
-     "tags": [],
-     "title": "heydamir/unslop",
-     "url": "https://github.com/heydamir/unslop",
-     "velocity": 2207.89
-    }
-   ],
-   "keys": [
-    "gh:deepseek-ai/dsh-superagent-prototype",
-    "hfp:2610.38568",
-    "gh:heydamir/unslop"
-   ]
-  },
-  {
-   "channel": "main",
-   "date": "2026-11-01",
-   "id": "1566271880804180086",
-   "items": [
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.583,
-     "key": "hfp:2610.38331",
-     "metric": 12,
-     "relevance": 1.42,
-     "section": "relevant",
-     "source": "hf-paper",
-     "tags": [
-      "推論/量化",
-      "中文/國產模型",
-      "訓練/對齊"
-     ],
-     "title": "Multi-Token Prediction Done Right",
-     "url": "https://huggingface.co/papers/2610.38331",
-     "velocity": 12.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.917,
-     "key": "hfp:2610.39302",
-     "metric": 58,
-     "relevance": 1.0,
-     "section": "relevant",
-     "source": "hf-paper",
-     "tags": [
-      "評測/幻覺"
-     ],
-     "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
-     "url": "https://huggingface.co/papers/2610.39302",
-     "velocity": 58.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.5,
-     "key": "hfp:2610.38342",
-     "metric": 11,
-     "relevance": 1.45,
-     "section": "relevant",
-     "source": "hf-paper",
-     "tags": [
-      "評測/幻覺",
-      "金融 NLP",
-      "Agent/RAG"
-     ],
-     "title": "Investor's Last Exam: Can AI Agents Do Equity Investment Without Seeing the Future?",
-     "url": "https://huggingface.co/papers/2610.38342",
-     "velocity": 11.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.694,
-     "key": "hfm:liquidai/lfm3-omni-2b",
-     "metric": 249,
-     "relevance": 1.0,
-     "section": "relevant",
-     "source": "hf-model",
-     "tags": [
-      "評測/幻覺"
-     ],
-     "title": "LiquidAI/LFM3-Omni-2B",
-     "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B",
-     "velocity": 231.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.385,
-     "key": "gh:xxpcy/pharmallm-agent",
-     "metric": 160,
-     "relevance": 1.33,
-     "section": "relevant",
-     "source": "github",
-     "tags": [
-      "推論/量化",
-      "Agent/RAG",
-      "CV/偵測"
-     ],
-     "title": "xxPcy/PharmaLLM-Agent",
-     "url": "https://github.com/xxPcy/PharmaLLM-Agent",
-     "velocity": 30.19
-    }
-   ],
-   "keys": [
-    "hfp:2610.38331",
-    "hfp:2610.39302",
-    "hfp:2610.38342",
-    "hfm:liquidai/lfm3-omni-2b",
-    "gh:xxpcy/pharmallm-agent"
-   ]
-  },
-  {
-   "channel": "main",
-   "date": "2026-11-02",
-   "id": "1566637968725119040",
-   "items": [
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 1.029,
-     "key": "gh:microsoft/tokeneconomizer",
-     "metric": 3979,
-     "relevance": 0.5,
-     "section": "big",
-     "source": "github",
-     "tags": [
-      "Agent/RAG"
-     ],
-     "title": "microsoft/TokenEconomizer",
-     "url": "https://github.com/microsoft/TokenEconomizer",
-     "velocity": 858.23
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.99,
-     "key": "gh:wangzan101/mika",
-     "metric": 3971,
-     "relevance": 0.5,
-     "section": "big",
-     "source": "github",
-     "tags": [
-      "Agent/RAG"
-     ],
-     "title": "wangzan101/Mika",
-     "url": "https://github.com/wangzan101/Mika",
-     "velocity": 1163.11
-    },
-    {
-     "collision": [],
-     "flags": [
-      "🔗 程式碼也在 GitHub 熱門：hyz317/HairDeck"
-     ],
-     "heat": 0.95,
-     "key": "hfp:2610.40599",
-     "metric": 24,
-     "relevance": 0.0,
-     "section": "big",
-     "source": "hf-paper",
-     "tags": [],
-     "title": "HairDeck: Animation-Ready Stylized Hair Cards from a Single Image",
-     "url": "https://huggingface.co/papers/2610.40599",
-     "velocity": 24.0
-    }
-   ],
-   "keys": [
-    "gh:microsoft/tokeneconomizer",
-    "gh:wangzan101/mika",
-    "hfp:2610.40599"
-   ]
-  },
-  {
-   "channel": "main",
-   "date": "2026-11-02",
-   "id": "1566637973901017143",
-   "items": [
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.871,
-     "key": "gh:speridlabs/idol-sdk",
-     "metric": 509,
-     "relevance": 1.0,
-     "section": "relevant",
-     "source": "github",
-     "tags": [
-      "推論/量化"
-     ],
-     "title": "speridlabs/idol-sdk",
-     "url": "https://github.com/speridlabs/idol-sdk",
-     "velocity": 186.1
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.533,
-     "key": "hfp:2610.40454",
-     "metric": 12,
-     "relevance": 1.33,
-     "section": "relevant",
-     "source": "hf-paper",
-     "tags": [
-      "評測/幻覺",
-      "訓練/對齊",
-      "Agent/RAG"
-     ],
-     "title": "Glance: The Generator Is Its Own Reranker",
-     "url": "https://huggingface.co/papers/2610.40454",
-     "velocity": 12.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.333,
-     "key": "hfp:2610.39264",
-     "metric": 10,
-     "relevance": 1.63,
-     "section": "relevant",
-     "source": "hf-paper",
-     "tags": [
-      "推論/量化",
-      "評測/幻覺",
-      "訓練/對齊",
-      "Agent/RAG"
-     ],
-     "title": "Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps",
-     "url": "https://huggingface.co/papers/2610.39264",
-     "velocity": 10.0
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.764,
-     "key": "gh:pika-labs/pika-h3-flex",
-     "metric": 383,
-     "relevance": 1.0,
-     "section": "relevant",
-     "source": "github",
-     "tags": [
-      "推論/量化"
-     ],
-     "title": "Pika-Labs/Pika-H3-Flex",
-     "url": "https://github.com/Pika-Labs/Pika-H3-Flex",
-     "velocity": 109.88
-    },
-    {
-     "collision": [],
-     "flags": [],
-     "heat": 0.467,
-     "key": "hfp:2610.39664",
-     "metric": 11,
-     "relevance": 1.33,
-     "section": "relevant",
-     "source": "hf-paper",
-     "tags": [
-      "評測/幻覺",
-      "訓練/對齊",
-      "Agent/RAG"
-     ],
-     "title": "EditAgent: Rethinking Agentic Image Editing",
-     "url": "https://huggingface.co/papers/2610.39664",
-     "velocity": 11.0
-    }
-   ],
-   "keys": [
-    "gh:speridlabs/idol-sdk",
-    "hfp:2610.40454",
-    "hfp:2610.39264",
-    "gh:pika-labs/pika-h3-flex",
-    "hfp:2610.39664"
-   ]
-  },
-  {
-   "channel": "main",
    "date": "2026-11-03",
    "id": "1567024004999553197",
    "items": [
@@ -5383,6 +5064,220 @@
     "gh:opensetlabs/openset-llm",
     "hfm:ibm-granite/granite-docling-v2-2b"
    ]
+  },
+  {
+   "channel": "main",
+   "date": "2026-12-03",
+   "id": "1577748058177937515",
+   "items": [
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 1.009,
+     "key": "gh:nebusec/artexpot",
+     "metric": 418,
+     "relevance": 0.5,
+     "section": "big",
+     "source": "github",
+     "tags": [
+      "Agent/RAG"
+     ],
+     "title": "NebuSec/ArtexPot",
+     "url": "https://github.com/NebuSec/ArtexPot",
+     "velocity": 235.72
+    },
+    {
+     "collision": [],
+     "flags": [
+      "📦 量化轉檔"
+     ],
+     "heat": 1.0,
+     "key": "hfm:amazon-fmr/ergo",
+     "metric": 1372,
+     "relevance": 0.52,
+     "section": "big",
+     "source": "hf-model",
+     "tags": [
+      "推論/量化",
+      "評測/幻覺"
+     ],
+     "title": "Amazon-FMR/Ergo",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "velocity": 1264.0
+    },
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 1.0,
+     "key": "hfp:2612.02442",
+     "metric": 135,
+     "relevance": 0.95,
+     "section": "big",
+     "source": "hf-paper",
+     "tags": [
+      "中文/國產模型",
+      "Agent/RAG"
+     ],
+     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+     "url": "https://huggingface.co/papers/2612.02442",
+     "velocity": 135.0
+    }
+   ],
+   "keys": [
+    "gh:nebusec/artexpot",
+    "hfm:amazon-fmr/ergo",
+    "hfp:2612.02442"
+   ]
+  },
+  {
+   "channel": "main",
+   "date": "2026-12-03",
+   "id": "1577748065811570763",
+   "items": [
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 0.907,
+     "key": "hfp:2612.02452",
+     "metric": 34,
+     "relevance": 1.48,
+     "section": "relevant",
+     "source": "hf-paper",
+     "tags": [
+      "推論/量化",
+      "評測/幻覺",
+      "訓練/對齊"
+     ],
+     "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+     "url": "https://huggingface.co/papers/2612.02452",
+     "velocity": 34.0
+    },
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 0.92,
+     "key": "hfp:2612.02084",
+     "metric": 56,
+     "relevance": 1.45,
+     "section": "relevant",
+     "source": "hf-paper",
+     "tags": [
+      "推論/量化",
+      "評測/幻覺",
+      "Agent/RAG"
+     ],
+     "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+     "url": "https://huggingface.co/papers/2612.02084",
+     "velocity": 56.0
+    },
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 0.84,
+     "key": "hfp:2612.00577",
+     "metric": 20,
+     "relevance": 1.42,
+     "section": "relevant",
+     "source": "hf-paper",
+     "tags": [
+      "評測/幻覺",
+      "中文/國產模型",
+      "訓練/對齊"
+     ],
+     "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+     "url": "https://huggingface.co/papers/2612.00577",
+     "velocity": 20.0
+    },
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 0.89,
+     "key": "gh:synna65/aida64-engineer-7",
+     "metric": 315,
+     "relevance": 1.15,
+     "section": "relevant",
+     "source": "github",
+     "tags": [
+      "評測/幻覺",
+      "Agent/RAG"
+     ],
+     "title": "Synna65/aida64-engineer-7",
+     "url": "https://github.com/Synna65/aida64-engineer-7",
+     "velocity": 87.5
+    },
+    {
+     "collision": [],
+     "flags": [],
+     "heat": 0.935,
+     "key": "gh:paoloanzn/ane-native",
+     "metric": 182,
+     "relevance": 1.0,
+     "section": "relevant",
+     "source": "github",
+     "tags": [
+      "推論/量化"
+     ],
+     "title": "paoloanzn/ane-native",
+     "url": "https://github.com/paoloanzn/ane-native",
+     "velocity": 134.96
+    }
+   ],
+   "keys": [
+    "hfp:2612.02452",
+    "hfp:2612.02084",
+    "hfp:2612.00577",
+    "gh:synna65/aida64-engineer-7",
+    "gh:paoloanzn/ane-native"
+   ]
+  },
+  {
+   "channel": "collision",
+   "date": "2026-12-03",
+   "id": "1577748071167692892",
+   "items": [
+    {
+     "collision": [
+      "量化 × 推論效能實驗"
+     ],
+     "flags": [],
+     "heat": 0.813,
+     "key": "hfp:2611.41862",
+     "metric": 17,
+     "relevance": 1.18,
+     "section": "collision",
+     "source": "hf-paper",
+     "tags": [
+      "推論/量化",
+      "訓練/對齊"
+     ],
+     "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+     "url": "https://huggingface.co/papers/2611.41862",
+     "velocity": 17.0
+    },
+    {
+     "collision": [
+      "量化 × 推論效能實驗"
+     ],
+     "flags": [],
+     "heat": 0.373,
+     "key": "hfp:2611.30027",
+     "metric": 3,
+     "relevance": 1.24,
+     "section": "collision",
+     "source": "hf-paper",
+     "tags": [
+      "推論/量化",
+      "中文/國產模型"
+     ],
+     "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware",
+     "url": "https://huggingface.co/papers/2611.30027",
+     "velocity": 3.0
+    }
+   ],
+   "keys": [
+    "hfp:2611.41862",
+    "hfp:2611.30027"
+   ]
   }
  ],
  "posted": {
@@ -5418,6 +5313,10 @@
   "fam:embeddinggemma-2": {
    "d": "2026-10-10",
    "v": 1302.0
+  },
+  "fam:ergo": {
+   "d": "2026-12-03",
+   "v": 1264.0
   },
   "fam:ernie-5.5-flash-base": {
    "d": "2026-11-12",
@@ -6020,6 +5919,10 @@
    "d": "2026-10-09",
    "v": 123.66
   },
+  "gh:nebusec/artexpot": {
+   "d": "2026-12-03",
+   "v": 235.72
+  },
   "gh:nexu-io/opengame": {
    "d": "2026-11-27",
    "v": 727.69
@@ -6063,6 +5966,10 @@
   "gh:paipiange/nvzhuang": {
    "d": "2026-10-30",
    "v": 362.7
+  },
+  "gh:paoloanzn/ane-native": {
+   "d": "2026-12-03",
+   "v": 134.96
   },
   "gh:patch-gg/anymove": {
    "d": "2026-10-28",
@@ -6191,6 +6098,10 @@
    "d": "2026-11-10",
    "v": 257.36
   },
+  "gh:synna65/aida64-engineer-7": {
+   "d": "2026-12-03",
+   "v": 87.5
+  },
   "gh:tencent/wevisone-vl": {
    "d": "2026-10-26",
    "v": 88.65
@@ -6290,6 +6201,10 @@
    "v": 99.0
   },
   "hfm:altworld/hemmingway-1": "2026-09-28",
+  "hfm:amazon-fmr/ergo": {
+   "d": "2026-12-03",
+   "v": 1264.0
+  },
   "hfm:autotrust/gev-26b-decide": {
    "d": "2026-10-09",
    "v": 1589.0
@@ -7420,6 +7335,10 @@
    "d": "2026-11-24",
    "v": 34.0
   },
+  "hfp:2611.30027": {
+   "d": "2026-12-03",
+   "v": 3.0
+  },
   "hfp:2611.30634": {
    "d": "2026-11-26",
    "v": 89.0
@@ -7547,23 +7466,29 @@
   "hfp:2611.38800": {
    "d": "2026-12-01",
    "v": 35.0
+  },
+  "hfp:2611.41862": {
+   "d": "2026-12-03",
+   "v": 17.0
+  },
+  "hfp:2612.00577": {
+   "d": "2026-12-03",
+   "v": 20.0
+  },
+  "hfp:2612.02084": {
+   "d": "2026-12-03",
+   "v": 56.0
+  },
+  "hfp:2612.02442": {
+   "d": "2026-12-03",
+   "v": 135.0
+  },
+  "hfp:2612.02452": {
+   "d": "2026-12-03",
+   "v": 34.0
   }
  },
  "runs": [
-  {
-   "date": "2026-11-02",
-   "errors": [],
-   "picked": {
-    "big": 3,
-    "collision": 0,
-    "relevant": 5
-   },
-   "stats": {
-    "github": 291,
-    "hf-model": 50,
-    "hf-paper": 16
-   }
-  },
   {
    "date": "2026-11-03",
    "errors": [],
@@ -7969,6 +7894,20 @@
     "hf-model": 50,
     "hf-paper": 68
    }
+  },
+  {
+   "date": "2026-12-03",
+   "errors": [],
+   "picked": {
+    "big": 3,
+    "collision": 2,
+    "relevant": 5
+   },
+   "stats": {
+    "github": 293,
+    "hf-model": 50,
+    "hf-paper": 76
+   }
   }
  ],
  "snapshots": {
@@ -7978,7 +7917,7 @@
   },
   "gh:0x1a6c1a9y/focus-clock": {
    "stars": 558,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:0x45dd/pwner": {
    "stars": 83,
@@ -8068,6 +8007,10 @@
    "stars": 348,
    "t": "2026-11-21T03:52:40+00:00"
   },
+  "gh:3kh0/portal-2": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:3ossekwezzit/reason-14-release": {
    "stars": 334,
    "t": "2026-11-27T04:54:37+00:00"
@@ -8124,6 +8067,10 @@
    "stars": 153,
    "t": "2026-11-21T03:52:40+00:00"
   },
+  "gh:aasejacobsen56168/papaya-nsfw-llm": {
+   "stars": 154,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:aathreynair22-bit/wifi-password-tester": {
    "stars": 336,
    "t": "2026-11-27T04:54:37+00:00"
@@ -8159,6 +8106,10 @@
   "gh:abedegno/borland-reborn": {
    "stars": 227,
    "t": "2026-11-18T04:08:04+00:00"
+  },
+  "gh:abenat1997/wellsaid-labs-pro": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:abhijot11/fabfilter-total": {
    "stars": 1096,
@@ -8300,14 +8251,6 @@
    "stars": 187,
    "t": "2026-11-29T03:38:18+00:00"
   },
-  "gh:advisorswitch/fl-studio": {
-   "stars": 301,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:advocatetriumph/better-discord": {
-   "stars": 203,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:aenvo/muselink": {
    "stars": 300,
    "t": "2026-11-30T04:05:56+00:00"
@@ -8393,8 +8336,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:ai-fange/a-microrobot-that-can-rollerskate": {
-   "stars": 279,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 320,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ai-timon/timon": {
    "stars": 283,
@@ -8461,8 +8404,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:alesha-pro/llm.asm": {
-   "stars": 4413,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 4782,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:alex-lee-dev2000a1/solara-executor-v3-portable": {
    "stars": 218,
@@ -8724,10 +8667,6 @@
    "stars": 565,
    "t": "2026-11-11T02:41:13+00:00"
   },
-  "gh:anhao/ai-pose-gallery-zh": {
-   "stars": 5168,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:anikethanareddy/persona-3-reload-mod-manager": {
    "stars": 213,
    "t": "2026-11-29T03:38:18+00:00"
@@ -8765,8 +8704,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:antfu/img-auto-parallax": {
-   "stars": 278,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 728,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:anthony685e648/voidstrap": {
    "stars": 154,
@@ -8900,10 +8839,6 @@
    "stars": 295,
    "t": "2026-11-15T02:31:06+00:00"
   },
-  "gh:archivethrushhook/adobe-after-effects": {
-   "stars": 301,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:archwayjam40/capcut-pro-desktop-portable": {
    "stars": 300,
    "t": "2026-11-30T04:05:56+00:00"
@@ -8929,8 +8864,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:arekejoker/sprite-turntable": {
-   "stars": 335,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 356,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:arenasoldierplay/microsoft-office": {
    "stars": 301,
@@ -8963,14 +8898,6 @@
   "gh:armordovemode/iobit-driver-booster": {
    "stars": 308,
    "t": "2026-11-11T02:41:13+00:00"
-  },
-  "gh:armskostrike/discord-server-raider": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:armslocksmithamplify/passfab-unlocker": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:armspheasantfurnace/ios-unlocker": {
    "stars": 309,
@@ -9060,10 +8987,6 @@
    "stars": 295,
    "t": "2026-12-01T11:40:20+00:00"
   },
-  "gh:aschmelyun/print-my-profile-pic": {
-   "stars": 1700,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:ash793318/windows-hardware-monitor": {
    "stars": 1682,
    "t": "2026-12-01T11:40:20+00:00"
@@ -9108,10 +9031,6 @@
    "stars": 330,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:astralbyretake/microsoft-office": {
-   "stars": 203,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:astralglifill/keyshot-pro": {
    "stars": 306,
    "t": "2026-11-11T02:41:13+00:00"
@@ -9133,8 +9052,8 @@
    "t": "2026-11-11T02:41:13+00:00"
   },
   "gh:attilahuff/roblox-executor-x64": {
-   "stars": 637,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 622,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:attolovebird/landr-plugin-bundle": {
    "stars": 314,
@@ -9147,10 +9066,6 @@
   "gh:auk530/claude-code-cli-pro-reset": {
    "stars": 244,
    "t": "2026-11-30T04:05:56+00:00"
-  },
-  "gh:aurafromfurnish/pump-fun": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:auscaster/silvertongue": {
    "stars": 115,
@@ -9228,10 +9143,6 @@
    "stars": 108,
    "t": "2026-11-05T03:24:33+00:00"
   },
-  "gh:azrinaldi/opencode-free-bridge": {
-   "stars": 85,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:azure-fossil-maker/serum-2-desktop": {
    "stars": 211,
    "t": "2026-11-20T03:56:00+00:00"
@@ -9247,10 +9158,6 @@
   "gh:azuremaple1997/coreldraw-desktop": {
    "stars": 305,
    "t": "2026-11-19T04:03:56+00:00"
-  },
-  "gh:azurerockcode/roblox-game-copier": {
-   "stars": 400,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:azuresail195/wondershare-recoverit-desktop": {
    "stars": 305,
@@ -9352,14 +9259,6 @@
    "stars": 187,
    "t": "2026-11-29T03:38:18+00:00"
   },
-  "gh:barriersongvolt/quant-trading-bot": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:baruquerodrigues/llm-legislativo": {
-   "stars": 497,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:basaltcongressman/wise-registrity": {
    "stars": 561,
    "t": "2026-11-11T02:41:13+00:00"
@@ -9389,12 +9288,8 @@
    "t": "2026-11-14T03:01:47+00:00"
   },
   "gh:bastionattic/gta-6-pc-benchmark-trainer-x64": {
-   "stars": 199,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:battalionalchemist/slideshow-video-maker": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 187,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:bc160201983/gow-ascension-recomp": {
    "stars": 190,
@@ -9441,8 +9336,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:beautifulrem/tdl-next": {
-   "stars": 1382,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1723,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:beecaptivate/pc-cleanup-optimizer": {
    "stars": 246,
@@ -9500,10 +9395,6 @@
    "stars": 306,
    "t": "2026-11-19T04:03:56+00:00"
   },
-  "gh:benderandrew069/deepseek-api-pricing-2026": {
-   "stars": 699,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:benhhq1993s5/dune-awakening-external-player-ornithopter-radar-portable": {
    "stars": 341,
    "t": "2026-11-22T02:57:41+00:00"
@@ -9523,6 +9414,10 @@
   "gh:betelgeuse-ai/betelgeuse": {
    "stars": 211,
    "t": "2026-11-20T03:56:00+00:00"
+  },
+  "gh:betty-tech06/elgato-stream-deck-plus-software": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:bhaveshpham/tableau-prep-win": {
    "stars": 389,
@@ -9614,7 +9509,7 @@
   },
   "gh:blendegretjudge/pclabs": {
    "stars": 319,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:blendhokagedestroy/ai--manus": {
    "stars": 295,
@@ -9712,10 +9607,6 @@
    "stars": 983,
    "t": "2026-11-20T03:56:00+00:00"
   },
-  "gh:bottomzuplaza/trx-drainer-bot": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:boykopovar/anybox": {
    "stars": 379,
    "t": "2026-11-26T04:53:46+00:00"
@@ -9737,8 +9628,8 @@
    "t": "2026-11-20T03:56:00+00:00"
   },
   "gh:brainintelli/biosignal-guided-llm-reinforcement-learning": {
-   "stars": 388,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 452,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:brainstormity/lightpost": {
    "stars": 351,
@@ -9767,14 +9658,6 @@
   "gh:breakstreamrescue/dft-pro": {
    "stars": 201,
    "t": "2026-11-06T03:21:12+00:00"
-  },
-  "gh:breakunsever/adobe-audition": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:breezeswiftbasin/capcut-for-windows": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:brenpoly/cardboardxr": {
    "stars": 179,
@@ -9823,10 +9706,6 @@
   "gh:brightsongwrath/personal-data-deletor-osint": {
    "stars": 650,
    "t": "2026-11-06T03:21:12+00:00"
-  },
-  "gh:brighttortoiseday/foneazy-mobile": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:brinkscholarstove/nero-platinum": {
    "stars": 329,
@@ -9889,8 +9768,8 @@
    "t": "2026-11-13T03:20:54+00:00"
   },
   "gh:bytecodeocaml/info-zip-setup": {
-   "stars": 324,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:bytedance/axion1_0": {
    "stars": 72,
@@ -9905,8 +9784,8 @@
    "t": "2026-11-08T02:17:51+00:00"
   },
   "gh:cabreradtm/repdix-telegram-database-bot": {
-   "stars": 210,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 162,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:cache-slip/exllamav2-windows-webui": {
    "stars": 241,
@@ -10008,13 +9887,9 @@
    "stars": 390,
    "t": "2026-11-23T03:39:44+00:00"
   },
-  "gh:catbirdstaple/ccleaner-pro": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:catherinehosseini/trellis-3d-cuda": {
-   "stars": 426,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 415,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:catherineramirez19706/fling-things-and-people-roblox-script": {
    "stars": 285,
@@ -10041,8 +9916,8 @@
    "t": "2026-11-21T03:52:40+00:00"
   },
   "gh:ccarter01011/traxagent-claude-plugin": {
-   "stars": 226,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 251,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ccch1mneyyy/dsh-go": {
    "stars": 21881,
@@ -10071,10 +9946,6 @@
   "gh:ceilingyaportico/ph-downloader": {
    "stars": 332,
    "t": "2026-11-11T02:41:13+00:00"
-  },
-  "gh:celestialstarfish/ads-blocker": {
-   "stars": 401,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:cem99974/steamtools-windows-x64": {
    "stars": 307,
@@ -10113,12 +9984,8 @@
    "t": "2026-11-04T02:58:16+00:00"
   },
   "gh:changelogopenid463/chattts-fp8": {
-   "stars": 178,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:changhaoting1998-star/manufacturing-wechat-miniapp-starter": {
-   "stars": 275,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 172,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:chanke17/kurocat": {
    "stars": 822,
@@ -10148,10 +10015,6 @@
    "stars": 247,
    "t": "2026-11-16T02:40:18+00:00"
   },
-  "gh:chartinspection/uttorent": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:chatandbuild/conjectures": {
    "stars": 401,
    "t": "2026-11-30T04:05:56+00:00"
@@ -10159,10 +10022,6 @@
   "gh:chatvia/chatvia": {
    "stars": 116,
    "t": "2026-11-04T02:58:16+00:00"
-  },
-  "gh:cheetahestimate/kms-pico": {
-   "stars": 401,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:chenlelin7988/the-great-build-roblox-script": {
    "stars": 289,
@@ -10269,12 +10128,8 @@
    "t": "2026-11-06T03:21:12+00:00"
   },
   "gh:cirquegilding2943/dont-splash-script-hub": {
-   "stars": 362,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:citycarpenterquicken/studioonepro7": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 349,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:cityfiremanwave/fonepaw-unlocker": {
    "stars": 400,
@@ -10291,10 +10146,6 @@
   "gh:clampbeecrane/payday-3-trainer-tool": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
-  },
-  "gh:clampiaspiral/scrcpy": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:clampoverlord46/ai--manus": {
    "stars": 187,
@@ -10341,8 +10192,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:closure5573/facefusion-fp8": {
-   "stars": 325,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:cloudcode04/runway-ml-pro-win": {
    "stars": 385,
@@ -10364,10 +10215,6 @@
    "stars": 179,
    "t": "2026-11-21T03:52:40+00:00"
   },
-  "gh:coalfiremancrater/designcenter-nx": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:coasthorsereckon/autodesk-3ds-max": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
@@ -10375,10 +10222,6 @@
   "gh:cobaltslate/bambu-studio": {
    "stars": 303,
    "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:cobblerhover/auto-withdraw-bot": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:cocosgt/riemann-hypothesis-lean": {
    "stars": 576,
@@ -10448,14 +10291,6 @@
    "stars": 200,
    "t": "2026-11-05T03:24:33+00:00"
   },
-  "gh:consciousnessvision/touch-copy": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:constablepucker/honkai-star-rail-cheat": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:contactbenkabour-svg/bdo-enhancement-tool": {
    "stars": 213,
    "t": "2026-11-29T03:38:18+00:00"
@@ -10488,10 +10323,6 @@
    "stars": 242,
    "t": "2026-11-30T04:05:56+00:00"
   },
-  "gh:coordinateguardgorge/microsoft-project": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:copperhammerpeace/delta-force-trainer-tool": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
@@ -10504,9 +10335,9 @@
    "stars": 560,
    "t": "2026-11-11T02:41:13+00:00"
   },
-  "gh:courthunterkey/discord-quest-completer": {
-   "stars": 400,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:correiaok4n4/arturia-minilab-3": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:coveindigo9936/borderlands-2-mod-menu": {
    "stars": 250,
@@ -10563,14 +10394,6 @@
   "gh:croma-labs/paradero": {
    "stars": 103,
    "t": "2026-11-13T03:20:54+00:00"
-  },
-  "gh:cthulhustormstore/atas-trading-bot": {
-   "stars": 301,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:cubedoveabide9/discord-server-cloner": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:cuesta4/gow3rehooked": {
    "stars": 244,
@@ -10685,8 +10508,8 @@
    "t": "2026-11-26T04:53:46+00:00"
   },
   "gh:danil0v3s/ui-catalogue": {
-   "stars": 305,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 428,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:dankumarlab2090u1/minecraft-hack-menu-2026": {
    "stars": 300,
@@ -10707,10 +10530,6 @@
   "gh:darhkfox/supermarioallstars": {
    "stars": 337,
    "t": "2026-11-11T02:41:13+00:00"
-  },
-  "gh:darkareaminaret/metatrader-5-bot": {
-   "stars": 314,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:darkcrow187/fortnite-esp-trainer": {
    "stars": 154,
@@ -10752,10 +10571,6 @@
    "stars": 345,
    "t": "2026-11-22T02:57:41+00:00"
   },
-  "gh:davemessew/agentflux": {
-   "stars": 236,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:david-ivanovio2004x4/schedule-i-melonloader-mod-menu-cash-portable-x64": {
    "stars": 343,
    "t": "2026-11-22T02:57:41+00:00"
@@ -10789,16 +10604,16 @@
    "t": "2026-11-06T03:21:12+00:00"
   },
   "gh:dayuwang401/scr-vl": {
-   "stars": 189,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 226,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:dayuwang401/vidroutebench": {
-   "stars": 193,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 250,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:dazacode/vilauncher": {
-   "stars": 888,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 924,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:dbreunig/nesformer": {
    "stars": 287,
@@ -10829,8 +10644,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:deeix-ai/cpui": {
-   "stars": 274,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 470,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:deeix-ai/winc": {
    "stars": 226,
@@ -10952,10 +10767,6 @@
    "stars": 479,
    "t": "2026-11-10T04:34:12+00:00"
   },
-  "gh:didi/helixharness": {
-   "stars": 240,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:diego3g/craft": {
    "stars": 311,
    "t": "2026-11-21T03:52:40+00:00"
@@ -10989,8 +10800,8 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:dimitrifourny/fast-decomp": {
-   "stars": 504,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 544,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:dimnyohollow/capcut-pro-video-editor-latest": {
    "stars": 173,
@@ -11011,14 +10822,6 @@
   "gh:diplomatshadow/display-fusion": {
    "stars": 200,
    "t": "2026-11-04T02:58:16+00:00"
-  },
-  "gh:distributorclip/wise-care": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:distributorfollow23/microsoft-365": {
-   "stars": 206,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:distributorknit/metatrader-5-bot": {
    "stars": 300,
@@ -11145,16 +10948,24 @@
    "t": "2026-11-11T02:41:13+00:00"
   },
   "gh:doubleghosty/cool_fox": {
-   "stars": 1228,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1270,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:doug-218/blender-ai-copilot-forge": {
    "stars": 509,
    "t": "2026-11-18T04:08:04+00:00"
   },
   "gh:douglas3554/uniswap-v4-mev-bot": {
-   "stars": 581,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 566,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:dpowell1281/replit-desktop-pro": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:dqev/rustorizer": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:dqhieu/silica": {
    "stars": 171,
@@ -11212,6 +11023,10 @@
    "stars": 318,
    "t": "2026-11-13T03:20:54+00:00"
   },
+  "gh:ducpillai315/msi-center-pro": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:duoasa/duoasa-skill": {
    "stars": 179,
    "t": "2026-11-20T03:56:00+00:00"
@@ -11235,6 +11050,10 @@
   "gh:duyunzhoudyz/dyz-med-paper-skills": {
    "stars": 265,
    "t": "2026-11-07T02:39:51+00:00"
+  },
+  "gh:duzhenxun/pop-agent": {
+   "stars": 164,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:eagle-hq/eagle-4": {
    "stars": 1152,
@@ -11261,8 +11080,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:echostretch/kstuff-ng": {
-   "stars": 782,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 951,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:echowheat99/koboldcpp-webui": {
    "stars": 320,
@@ -11329,8 +11148,12 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:egretprairie62787/solana-bot-cli": {
-   "stars": 597,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 581,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:eikkapine/jaxe": {
+   "stars": 969,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:eikkapine/victory-amd": {
    "stars": 766,
@@ -11344,9 +11167,13 @@
    "stars": 428,
    "t": "2026-11-29T03:38:18+00:00"
   },
+  "gh:eladlaor/hallucinations-math-lab": {
+   "stars": 182,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:elderrampart/automatic1111-local-ai": {
-   "stars": 339,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 328,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:elegantic/designcenter-nx-desktop": {
    "stars": 1279,
@@ -11445,8 +11272,8 @@
    "t": "2026-11-11T02:41:13+00:00"
   },
   "gh:enameldrift/gpt-fdisk-setup": {
-   "stars": 354,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 342,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:enayah785/payday-3-enhancer": {
    "stars": 335,
@@ -11477,8 +11304,8 @@
    "t": "2026-11-03T03:53:37+00:00"
   },
   "gh:enwove/flyx": {
-   "stars": 208,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 229,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:erensrtky/cogit": {
    "stars": 170,
@@ -11513,8 +11340,8 @@
    "t": "2026-11-22T02:57:41+00:00"
   },
   "gh:erikbhat76/qwen-fp8": {
-   "stars": 186,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 181,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:erkamyaman/rea-games": {
    "stars": 614,
@@ -11621,8 +11448,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:fanch-hui/agy-lab": {
-   "stars": 545,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 596,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:fangsongbang/solidworks-cad": {
    "stars": 400,
@@ -11704,10 +11531,6 @@
    "stars": 345,
    "t": "2026-11-22T02:57:41+00:00"
   },
-  "gh:fencerengage/courier-dota2": {
-   "stars": 291,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:fendouai/viralforge": {
    "stars": 246,
    "t": "2026-11-17T05:01:21+00:00"
@@ -11715,10 +11538,6 @@
   "gh:fengyiqicoder/awesome-fable-5.2": {
    "stars": 312,
    "t": "2026-11-16T02:40:18+00:00"
-  },
-  "gh:feraldoctorrecover60/wise-registrity": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:fercoev/youtube-stats-tool": {
    "stars": 212,
@@ -11765,8 +11584,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:finiteloop/truss": {
-   "stars": 319,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 481,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:finktheartist/rubber-hose-ui": {
    "stars": 206,
@@ -11789,8 +11608,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:firecrawl/yoji": {
-   "stars": 322,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 492,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:firmwareawl171/equicord-setup": {
    "stars": 276,
@@ -11864,10 +11683,6 @@
    "stars": 144,
    "t": "2026-11-14T03:01:47+00:00"
   },
-  "gh:flooddamselshow/movavi-screen-recorder": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:floorflamedone/androidunlocker": {
    "stars": 220,
    "t": "2026-11-08T02:17:51+00:00"
@@ -11929,16 +11744,16 @@
    "t": "2026-12-01T11:40:20+00:00"
   },
   "gh:forguse/ref-to-pptx-skill": {
-   "stars": 481,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 537,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:formerrelease/auto-withdraw-bot": {
    "stars": 216,
    "t": "2026-11-07T02:39:51+00:00"
   },
   "gh:forth288/code-blocks-session-manager": {
-   "stars": 342,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 324,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:forthsaddle/cursor-ide-manager-x64": {
    "stars": 258,
@@ -12053,8 +11868,8 @@
    "t": "2026-11-18T04:08:04+00:00"
   },
   "gh:fuseairflow57/codex-executor": {
-   "stars": 390,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 377,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:fusepantheroutfit/fonetrans": {
    "stars": 201,
@@ -12063,6 +11878,10 @@
   "gh:futuremls-lab/flashstates": {
    "stars": 217,
    "t": "2026-11-14T03:01:47+00:00"
+  },
+  "gh:futureppo/fuck_baidunetdisk": {
+   "stars": 342,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:fuyichen0725/blinkmimic": {
    "stars": 184,
@@ -12081,8 +11900,8 @@
    "t": "2026-12-01T11:40:20+00:00"
   },
   "gh:fzakaria/tabernetes": {
-   "stars": 326,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 345,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:g4rdner26/luminar-neo-win": {
    "stars": 394,
@@ -12093,8 +11912,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:gaborhood/ldsr-portable": {
-   "stars": 215,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 213,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:gabriel2392/sve-2026-3546": {
    "stars": 156,
@@ -12149,8 +11968,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:gary23w/f-ck_data_brokers": {
-   "stars": 3431,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3982,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:gasserfarag60-droid/multiple-monitors-tool": {
    "stars": 335,
@@ -12161,8 +11980,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:gateway2385/7-zip-pro": {
-   "stars": 337,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 328,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:gateway5508/wan-2-1-video-ai-webui-x64": {
    "stars": 275,
@@ -12229,8 +12048,8 @@
    "t": "2026-11-28T04:39:45+00:00"
   },
   "gh:gilding-chunk/flowframes-fp8": {
-   "stars": 173,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 169,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:girocrab/girocrab": {
    "stars": 230,
@@ -12292,10 +12111,6 @@
    "stars": 200,
    "t": "2026-11-03T03:53:37+00:00"
   },
-  "gh:glossnodeengage/android-unlocker": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:glowmanateewhirl/acronis": {
    "stars": 204,
    "t": "2026-11-06T03:21:12+00:00"
@@ -12303,6 +12118,10 @@
   "gh:glyph209/multiworld-game-randomizer-windows": {
    "stars": 1109,
    "t": "2026-12-01T11:40:20+00:00"
+  },
+  "gh:gminustwo/mgs-snakes": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:gminustwo/msr2ds": {
    "stars": 214,
@@ -12325,8 +12144,8 @@
    "t": "2026-11-26T04:53:46+00:00"
   },
   "gh:gokayfem/glsl-studies": {
-   "stars": 1019,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1108,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:gokayfem/image-to-sculpt": {
    "stars": 285,
@@ -12372,10 +12191,6 @@
    "stars": 300,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:gradegeneralpush/lossless-scaling": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:graphsheriff75/fortnite-pirate-shop-access": {
    "stars": 251,
    "t": "2026-11-18T04:08:04+00:00"
@@ -12393,8 +12208,8 @@
    "t": "2026-11-08T02:17:51+00:00"
   },
   "gh:graysons504/liveportrait-webui": {
-   "stars": 510,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 488,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:graystylistwind/cubase": {
    "stars": 220,
@@ -12403,6 +12218,10 @@
   "gh:greencodequiet/after-effects-2026-win": {
    "stars": 382,
    "t": "2026-11-23T03:39:44+00:00"
+  },
+  "gh:greenteamsky/mem-labs-2026": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:greenyucherish/autodesk-cfd": {
    "stars": 200,
@@ -12440,10 +12259,6 @@
    "stars": 230,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:gryphonautocratmatch/startall-back": {
-   "stars": 400,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:gryphonempress/ai--manus": {
    "stars": 187,
    "t": "2026-11-29T03:38:18+00:00"
@@ -12461,12 +12276,8 @@
    "t": "2026-11-08T02:17:51+00:00"
   },
   "gh:guanmo-ai/ui-moments": {
-   "stars": 366,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:guardsupporter/dr.fone-unlock": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 413,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:gufran7998/passfab-unlocker-desktop": {
    "stars": 1103,
@@ -12585,8 +12396,8 @@
    "t": "2026-11-14T03:01:47+00:00"
   },
   "gh:haruhi764/omnicad-skill": {
-   "stars": 309,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 332,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:hasanturner/discord-nitro-premium-win": {
    "stars": 386,
@@ -12601,16 +12412,12 @@
    "t": "2026-11-22T02:57:41+00:00"
   },
   "gh:hawkwarder/meteora-sniper-bot-trading": {
-   "stars": 341,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 331,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:hayden72/meteora-sniper-bot": {
-   "stars": 319,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:haydenschmitty/floorplan": {
-   "stars": 1824,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:hayfa1234/honkai-star-rail-enhancement-suite": {
    "stars": 1200,
@@ -12632,33 +12439,21 @@
    "stars": 272,
    "t": "2026-11-27T04:54:37+00:00"
   },
-  "gh:heartpebblehatchet/movavi-video-suite-plus": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:heather6583/eu4-europa-universalis-iv-trainer-mod-menu": {
    "stars": 274,
    "t": "2026-11-28T04:39:45+00:00"
   },
   "gh:hedgerowriverbed/rustdesk-pro": {
-   "stars": 362,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 345,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:heep-ai/restaurant-ai-skills": {
    "stars": 275,
    "t": "2026-11-22T02:57:41+00:00"
   },
-  "gh:heightmistenumerate/autodesk-inventor": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:helix398/discord-desktop-client": {
    "stars": 1014,
    "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:helixhornettrip/grayket": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:hembramneeraj3-create/aida-64-extreme": {
    "stars": 1304,
@@ -12667,10 +12462,6 @@
   "gh:hendersonbharat/avast-premium-security-win": {
    "stars": 387,
    "t": "2026-11-23T03:39:44+00:00"
-  },
-  "gh:heqiangdiao-wq/ai-cross-border-ecommerce-agent-toolkit": {
-   "stars": 894,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:herdbuilderestimate/roblox-studio-mcp": {
    "stars": 428,
@@ -12744,10 +12535,6 @@
    "stars": 219,
    "t": "2026-11-08T02:17:51+00:00"
   },
-  "gh:hivevanquishersky/voicechanger": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:hk0299093-debug/autodesk-inventor-desktop-edition": {
    "stars": 480,
    "t": "2026-11-12T03:44:24+00:00"
@@ -12797,8 +12584,8 @@
    "t": "2026-11-13T03:20:54+00:00"
   },
   "gh:hsgod/ps5-fpsunlocker-gta6": {
-   "stars": 611,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 689,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:htoopuae-blip/zenless-zone-zero-mod-menu": {
    "stars": 153,
@@ -12835,6 +12622,10 @@
   "gh:hubamongrescue/hearthstone-battlegrounds-tracker": {
    "stars": 155,
    "t": "2026-11-08T02:17:51+00:00"
+  },
+  "gh:hubscripttrue7044/newfangled-equivocate": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:hubunprovide/monero-miner": {
    "stars": 200,
@@ -12905,8 +12696,8 @@
    "t": "2026-11-11T02:41:13+00:00"
   },
   "gh:iamajmeena/neonclipping": {
-   "stars": 3170,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3219,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:iampristus/robux-generator": {
    "stars": 334,
@@ -12937,8 +12728,8 @@
    "t": "2026-11-24T06:54:00+00:00"
   },
   "gh:idjqhs/gemini-pro-engine": {
-   "stars": 214,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 166,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:igawa6/peanuts-native": {
    "stars": 334,
@@ -12988,10 +12779,6 @@
    "stars": 382,
    "t": "2026-11-23T03:39:44+00:00"
   },
-  "gh:imagepheasantfoyer/musicmakerunlimited": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:immortal-protocols/lastbook": {
    "stars": 1844,
    "t": "2026-11-18T04:08:04+00:00"
@@ -13026,11 +12813,11 @@
   },
   "gh:inevolin/claude-code-usage-analysis": {
    "stars": 172,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ink-q/agy-fast": {
-   "stars": 3036,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3288,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:inletleechpillar/honeypot-detector": {
    "stars": 200,
@@ -13043,10 +12830,6 @@
   "gh:innerdaimyopush/iobit-driver-booster": {
    "stars": 220,
    "t": "2026-11-08T02:17:51+00:00"
-  },
-  "gh:innershapepergola/ifunbox": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:interactive-active-ai/nexttransformer": {
    "stars": 484,
@@ -13105,8 +12888,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:itsthecsguy/ratchet": {
-   "stars": 287,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 366,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:itzrealraja-lang/lovelier-live-reloader": {
    "stars": 212,
@@ -13165,8 +12948,8 @@
    "t": "2026-11-22T02:57:41+00:00"
   },
   "gh:jackson-cmd/risk-aware-trading-agents": {
-   "stars": 513,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 520,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:jackwener/dsh-android": {
    "stars": 972,
@@ -13234,7 +13017,7 @@
   },
   "gh:jaredfreellm/freellm_install": {
    "stars": 254,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:jarrodfreeman3930/bloody-ragdoll-physics-script": {
    "stars": 257,
@@ -13243,6 +13026,10 @@
   "gh:jasoncharb/directory-opus": {
    "stars": 1294,
    "t": "2026-11-12T03:44:24+00:00"
+  },
+  "gh:jasontitus/loopedqwen": {
+   "stars": 196,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:jayduffy41696/star-wars-overlay-x64": {
    "stars": 286,
@@ -13277,8 +13064,8 @@
    "t": "2026-11-10T04:34:12+00:00"
   },
   "gh:jeffereyn163/gpt2-webui": {
-   "stars": 208,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 203,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:jenkinwoo/sheeridverify": {
    "stars": 2045,
@@ -13335,6 +13122,10 @@
   "gh:jnikitin06/pioneer-dj-rekordbox-win": {
    "stars": 386,
    "t": "2026-11-23T03:39:44+00:00"
+  },
+  "gh:joadams76/clickup-desktop-business": {
+   "stars": 311,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:joanegorov01/capture-one-pro-win": {
    "stars": 385,
@@ -13597,8 +13388,8 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:keel62155/victoryunified": {
-   "stars": 494,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 502,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:keganmt/postcreator-social-card-studio": {
    "stars": 154,
@@ -13609,8 +13400,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:kendrick4327/do-not-stop-script-x64": {
-   "stars": 394,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 383,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:kenkaiii/roamies": {
    "stars": 312,
@@ -13647,6 +13438,10 @@
   "gh:kevin-weng04f9/awp-gg-executor-roblox-x64": {
    "stars": 215,
    "t": "2026-11-22T02:57:41+00:00"
+  },
+  "gh:kevinborisov/ansys-spaceclaim-2026": {
+   "stars": 319,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:kevincodeeng2099i4/shadps4-bloodborne-pc-1440p-4k-resolution-scaler-portable": {
    "stars": 338,
@@ -13697,8 +13492,8 @@
    "t": "2026-11-29T03:38:18+00:00"
   },
   "gh:kiln-port/gpt4all-portable": {
-   "stars": 237,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 225,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:kilolonion/agent-vscreen": {
    "stars": 187,
@@ -13711,10 +13506,6 @@
   "gh:kindlecider/awp-gg-executor": {
    "stars": 255,
    "t": "2026-11-30T04:05:56+00:00"
-  },
-  "gh:kindpurify64/fonepaw-unlocker": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:kingfishercreate/instagram-liker-bot": {
    "stars": 220,
@@ -13738,7 +13529,7 @@
   },
   "gh:kivanow/sessionly": {
    "stars": 189,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:kiwiqaaustralia/tenorshare-4ukey-utility": {
    "stars": 335,
@@ -13751,18 +13542,6 @@
   "gh:knitgnatconduit/ios-unlocker": {
    "stars": 220,
    "t": "2026-11-08T02:17:51+00:00"
-  },
-  "gh:knittanagercolander/ultra-iso": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:knotcicadaspout/robux-generator": {
-   "stars": 204,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:knotsteersmanatrium/cellebrite-ufed": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:kobimusic/dettato": {
    "stars": 231,
@@ -13825,8 +13604,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:kristoferh37374/capture-one-pro-windows-x64": {
-   "stars": 349,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 339,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:krogerss/youtube-like-bot": {
    "stars": 153,
@@ -13889,8 +13668,8 @@
    "t": "2026-11-03T03:53:37+00:00"
   },
   "gh:lacquerflaky83/swarmui-cuda": {
-   "stars": 274,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 260,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:lacquerowldirect/ads-blocker": {
    "stars": 300,
@@ -14089,8 +13868,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:lichencove/depth-incremental-script": {
-   "stars": 338,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 325,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:lidija52/filmora-license-short-video-studio": {
    "stars": 205,
@@ -14121,8 +13900,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:lilpez/lpz-framegen": {
-   "stars": 337,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 456,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:lilusyon/f-secure-internet-security": {
    "stars": 102,
@@ -14193,8 +13972,8 @@
    "t": "2026-11-04T02:58:16+00:00"
   },
   "gh:liufelix2004/dsh-workbuddy": {
-   "stars": 250,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 256,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:liujiaqi2024/free-claudeopus-5.5": {
    "stars": 71,
@@ -14245,20 +14024,20 @@
    "t": "2026-11-14T03:01:47+00:00"
   },
   "gh:lobomfz/victory-xmem": {
-   "stars": 340,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1428,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:lofisu/offerhunter": {
+   "stars": 166,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:logbor2000/adobe-photoshop-elements-win": {
    "stars": 377,
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:logitcai/tinybrain": {
-   "stars": 585,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:logojouninhammer/ph-downloader": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 596,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:logoloopshanty/fonepaw-unlocker": {
    "stars": 200,
@@ -14267,10 +14046,6 @@
   "gh:longnorth1998/charles-proxy-win": {
    "stars": 389,
    "t": "2026-11-23T03:39:44+00:00"
-  },
-  "gh:lookoutcoxswainwhirl/acronis": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:loon24/red-dead-redemption-2-trainer-x64": {
    "stars": 265,
@@ -14337,8 +14112,8 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:lrahimi24/applio-fp8": {
-   "stars": 329,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:lsernau/grh-lean": {
    "stars": 1250,
@@ -14417,8 +14192,12 @@
    "t": "2026-11-24T06:54:00+00:00"
   },
   "gh:lumidarin/agy-capsule": {
-   "stars": 431,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 446,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:lumtekvn/lumreels": {
+   "stars": 321,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:lun3330-design/keyshot-pro": {
    "stars": 334,
@@ -14433,12 +14212,8 @@
    "t": "2026-11-14T03:01:47+00:00"
   },
   "gh:lupes37511/pkg-config-lite-setup": {
-   "stars": 330,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:lusterlovebird/flash-crypto-generator": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:lusterropemakergrade/aomei-backupper": {
    "stars": 200,
@@ -14601,8 +14376,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:mankidev/antialgorithm": {
-   "stars": 1077,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1141,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:manufacturingsaw/horizon-capes-skins-minecraft": {
    "stars": 202,
@@ -14613,8 +14388,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:marblekilnwork/metamask-sniper-bot": {
-   "stars": 380,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 369,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:marbleorbweb94/ninjatrader-bot": {
    "stars": 300,
@@ -14700,13 +14475,9 @@
    "stars": 336,
    "t": "2026-11-28T04:39:45+00:00"
   },
-  "gh:masterviaduct/rufus": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:mata60/jupiter-trading-bot": {
-   "stars": 473,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 455,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:matheusmongarde/garimpo": {
    "stars": 277,
@@ -14753,8 +14524,8 @@
    "t": "2026-11-03T03:53:37+00:00"
   },
   "gh:mays69426/oobabooga-webui": {
-   "stars": 500,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 477,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:mazulo/leis-mcp": {
    "stars": 66,
@@ -14869,8 +14640,8 @@
    "t": "2026-11-11T02:41:13+00:00"
   },
   "gh:merlindrawbridge/ability-wars-script-hub": {
-   "stars": 344,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 333,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:mesharimdawood-lgtm/discord-server-cloner": {
    "stars": 335,
@@ -14904,10 +14675,6 @@
    "stars": 220,
    "t": "2026-11-08T02:17:51+00:00"
   },
-  "gh:metropolismist/unlockgo": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:mhfed/vn-law-check": {
    "stars": 471,
    "t": "2026-11-08T02:17:51+00:00"
@@ -14932,17 +14699,9 @@
    "stars": 383,
    "t": "2026-11-23T03:39:44+00:00"
   },
-  "gh:microsoft/tokeneconomizer": {
-   "stars": 3979,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:midnightclitug/iobit-driver-booster": {
    "stars": 300,
    "t": "2026-11-04T02:58:16+00:00"
-  },
-  "gh:midwifecompact/reason-14": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:mieramiera/external-raid-bot": {
    "stars": 153,
@@ -15121,8 +14880,8 @@
    "t": "2026-11-21T03:52:40+00:00"
   },
   "gh:mocasus/unprompted": {
-   "stars": 473,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 522,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:modelflare-ai/anymodelbot": {
    "stars": 4106,
@@ -15196,13 +14955,9 @@
    "stars": 375,
    "t": "2026-11-23T03:39:44+00:00"
   },
-  "gh:moonbricklayer35/cinebench": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:mopmonkai/mopmonk-ds-1.0-preview": {
-   "stars": 221,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 226,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:morainefailover5640/rabby-wallet-bot-cli": {
    "stars": 283,
@@ -15328,18 +15083,6 @@
    "stars": 262,
    "t": "2026-11-03T03:53:37+00:00"
   },
-  "gh:muse-ai-lab/remcts": {
-   "stars": 274,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:muse-ai-lab/statetrack": {
-   "stars": 261,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:muse-ai-lab/surveygraph": {
-   "stars": 250,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:museumcassowarycarve/twitch-drops-miner": {
    "stars": 119,
    "t": "2026-11-13T03:20:54+00:00"
@@ -15360,6 +15103,10 @@
    "stars": 212,
    "t": "2026-11-29T03:38:18+00:00"
   },
+  "gh:mxhm11cr/wsm": {
+   "stars": 468,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:mylea1/phongent": {
    "stars": 351,
    "t": "2026-11-07T02:39:51+00:00"
@@ -15367,10 +15114,6 @@
   "gh:mymedspharmacy/phantom-blade-zero-trainer": {
    "stars": 479,
    "t": "2026-11-12T03:44:24+00:00"
-  },
-  "gh:mythicassemblyladle/rx-11-audio-editor": {
-   "stars": 310,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:mythichokagerepel/steam-inventory-value-desktop": {
    "stars": 393,
@@ -15415,10 +15158,6 @@
   "gh:nadezhdah/1password-8-win": {
    "stars": 377,
    "t": "2026-11-23T03:39:44+00:00"
-  },
-  "gh:nadircardinal/anyunlock": {
-   "stars": 400,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:nagavineerpasam/systems-to-ai-reading-map": {
    "stars": 165,
@@ -15481,8 +15220,8 @@
    "t": "2026-11-08T02:17:51+00:00"
   },
   "gh:ndarrr07/pro-llm-api-hub": {
-   "stars": 211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 162,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:nearaura/onmyojiautoscript": {
    "stars": 182,
@@ -15500,13 +15239,17 @@
    "stars": 392,
    "t": "2026-11-08T02:17:51+00:00"
   },
-  "gh:needletypethrust/ibm-spss": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:nebusec/artexpot": {
+   "stars": 418,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:neo5415/riot-game-offline-presence-manager": {
    "stars": 1115,
    "t": "2026-12-01T11:40:20+00:00"
+  },
+  "gh:neokrasav4ik/aibrush": {
+   "stars": 160,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:neondeex/atlas-filemanager": {
    "stars": 163,
@@ -15648,6 +15391,10 @@
    "stars": 538,
    "t": "2026-11-21T03:52:40+00:00"
   },
+  "gh:nileshgroup1991/izotope-nectar-4": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:nileshliu/acrobat-dc-win": {
    "stars": 388,
    "t": "2026-11-23T03:39:44+00:00"
@@ -15716,10 +15463,6 @@
    "stars": 6653,
    "t": "2026-11-11T02:41:13+00:00"
   },
-  "gh:notrexed/skyboundtotk": {
-   "stars": 469,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:nova0684/ffxiv-windows-launcher": {
    "stars": 1123,
    "t": "2026-12-01T11:40:20+00:00"
@@ -15745,8 +15488,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:nullmoth/daisy": {
-   "stars": 473,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 479,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:nvidia/hyperflare-inference": {
    "stars": 792,
@@ -15761,8 +15504,8 @@
    "t": "2026-11-28T04:39:45+00:00"
   },
   "gh:nwflower/reims-go": {
-   "stars": 1262,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1744,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:nwverse/persona": {
    "stars": 253,
@@ -15772,9 +15515,13 @@
    "stars": 215,
    "t": "2026-11-17T05:01:21+00:00"
   },
+  "gh:oathbreaker-ai/oathburn": {
+   "stars": 167,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:oatraven/pro-tools-audio-x64": {
-   "stars": 671,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 653,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:obasideyvid/ai--manus": {
    "stars": 193,
@@ -15885,8 +15632,8 @@
    "t": "2026-11-17T05:01:21+00:00"
   },
   "gh:open-agent-infra/rsinfer": {
-   "stars": 190,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 200,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:open-embodied/deephand": {
    "stars": 444,
@@ -15904,10 +15651,6 @@
    "stars": 267,
    "t": "2026-11-05T03:24:33+00:00"
   },
-  "gh:openbmb/minicpm-ocr": {
-   "stars": 746,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:opencoredev/islandcn": {
    "stars": 813,
    "t": "2026-11-19T04:03:56+00:00"
@@ -15921,8 +15664,8 @@
    "t": "2026-11-03T03:53:37+00:00"
   },
   "gh:opensetlabs/openset-llm": {
-   "stars": 2995,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3160,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:opokukopoku/gta-6-pc-release": {
    "stars": 274,
@@ -16000,10 +15743,6 @@
    "stars": 354,
    "t": "2026-11-19T04:03:56+00:00"
   },
-  "gh:outcrawlai/scout": {
-   "stars": 948,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:outpostkrewhirl86/capri-ai": {
    "stars": 345,
    "t": "2026-11-16T02:40:18+00:00"
@@ -16017,12 +15756,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:owl663/minecraft-overlay-x64": {
-   "stars": 456,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:oxnw/ai-phone": {
-   "stars": 394,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 438,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:oyukill/nvidia-dlss-5-swapper": {
    "stars": 212,
@@ -16037,8 +15772,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:pablogriffin226/mini-war-script-hub": {
-   "stars": 327,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:pablomatosdev/phantom-blade-zero-save-manager": {
    "stars": 479,
@@ -16060,6 +15795,10 @@
    "stars": 2134,
    "t": "2026-11-04T02:58:16+00:00"
   },
+  "gh:paipiange/uncensored-nsfw-ai-zh": {
+   "stars": 772,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:pakistanwala65-debug/whale-tracker": {
    "stars": 479,
    "t": "2026-11-10T04:34:12+00:00"
@@ -16071,6 +15810,10 @@
   "gh:paladinsmash84/aida-64-extreme": {
    "stars": 402,
    "t": "2026-11-09T02:33:07+00:00"
+  },
+  "gh:paoloanzn/ane-native": {
+   "stars": 182,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:papajaan1234/jenny-mod-remap": {
    "stars": 215,
@@ -16124,10 +15867,6 @@
    "stars": 537,
    "t": "2026-12-01T11:40:20+00:00"
   },
-  "gh:patch-gg/anymove": {
-   "stars": 460,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:patch-gg/pixelfx": {
    "stars": 4800,
    "t": "2026-11-05T03:24:33+00:00"
@@ -16139,6 +15878,10 @@
   "gh:pathzelocate/microsoft-365": {
    "stars": 199,
    "t": "2026-11-03T03:53:37+00:00"
+  },
+  "gh:patnguy01/sketch-93-windows": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:patriciaio/deflicker-for-after-effects-win": {
    "stars": 384,
@@ -16172,10 +15915,6 @@
    "stars": 300,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:pauseoruncouple/genesis-miner": {
-   "stars": 400,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:pdinh21701/dps-trainer-mod-menu": {
    "stars": 294,
    "t": "2026-11-28T04:39:45+00:00"
@@ -16196,13 +15935,9 @@
    "stars": 394,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:peasantmonitor/iobit-driver-booster": {
-   "stars": 328,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:pebblelumen31/pinokio-local-ai": {
-   "stars": 194,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 186,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:pedro77323/cs2-external": {
    "stars": 390,
@@ -16281,8 +16016,8 @@
    "t": "2026-11-08T02:17:51+00:00"
   },
   "gh:phillip3275/parallels-desktop-setup": {
-   "stars": 395,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 383,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:phishdestroy/tgwitness": {
    "stars": 222,
@@ -16309,8 +16044,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:pierridotite/mobile-agent-testers": {
-   "stars": 2972,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3184,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:pika-labs/pika-h3-flex": {
    "stars": 1977,
@@ -16364,10 +16099,6 @@
    "stars": 401,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:planetbytedescribe/quicken-deluxe": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:planetcraneinterface/autodesk-revit": {
    "stars": 276,
    "t": "2026-11-14T03:01:47+00:00"
@@ -16413,8 +16144,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:plug650/geoserver-pro-x64": {
-   "stars": 418,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 403,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:plume133/titanfall-2-northstar-client": {
    "stars": 1114,
@@ -16443,10 +16174,6 @@
   "gh:poco-ai/agentero-dsh-plugin": {
    "stars": 238,
    "t": "2026-11-19T04:03:56+00:00"
-  },
-  "gh:pointoocupola/hwid-spoofer": {
-   "stars": 304,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:polinaagarwal02/native-instruments-komplete-win": {
    "stars": 383,
@@ -16569,8 +16296,8 @@
    "t": "2026-11-03T03:53:37+00:00"
   },
   "gh:protobufrafters13/fooocus-fp8": {
-   "stars": 248,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 237,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:protonversestudio/wow-forever-builds-kindred": {
    "stars": 274,
@@ -16704,10 +16431,6 @@
    "stars": 200,
    "t": "2026-11-04T02:58:16+00:00"
   },
-  "gh:quantmlresearch/quant-handbook": {
-   "stars": 207,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:quantumbladesmith/fps-optimizer-universal-game-performance-booster-2026": {
    "stars": 301,
    "t": "2026-11-05T03:24:33+00:00"
@@ -16740,9 +16463,21 @@
    "stars": 522,
    "t": "2026-11-19T04:03:56+00:00"
   },
+  "gh:querycommitbyte/lucidpress-pro": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:querylabs77/quicken-business-2026": {
+   "stars": 311,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:quiccheese/code-blocks-session-manager": {
-   "stars": 412,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 403,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:quietforge1992/nmap-7-pro": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:quill400/windows-image-viewer": {
    "stars": 2017,
@@ -16757,8 +16492,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:quixiai/nvdriver": {
-   "stars": 2642,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 5370,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:quyetcao/ai-manus": {
    "stars": 93,
@@ -16804,10 +16539,6 @@
    "stars": 515,
    "t": "2026-11-18T04:08:04+00:00"
   },
-  "gh:radianceflaquicken/serato-dj-pro": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:radianfeintroduce/data-grip": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
@@ -16836,9 +16567,9 @@
    "stars": 300,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:rainshrimpgaze/ninjatrader-bot": {
-   "stars": 296,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:rainstackworks/xplorer2-ultimate": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rajdang7168/gi-genshin-impact-trainer-mod-menu": {
    "stars": 293,
@@ -16853,12 +16584,16 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:rakeshs2001/crystaldiskmark-9": {
-   "stars": 202,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 308,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ralco98/pia-vpn-privacy-suite": {
    "stars": 479,
    "t": "2026-11-12T03:44:24+00:00"
+  },
+  "gh:ralph-xue/paw-rest-client": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rambailiffhaul/sims4-updater-unlocker-dlc": {
    "stars": 221,
@@ -16879,6 +16614,10 @@
   "gh:ramenvr/autopilot": {
    "stars": 717,
    "t": "2026-11-05T03:24:33+00:00"
+  },
+  "gh:ramos7276/kubernetes-desktop-pro": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:randomhomelseman/cubase-studio": {
    "stars": 335,
@@ -16908,6 +16647,14 @@
    "stars": 95,
    "t": "2026-11-13T03:20:54+00:00"
   },
+  "gh:rashid-alvarez-79/solidedge-2026-foundation": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:rashidfreitas/special-k-mod": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:ratioableladle/dft-pro": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
@@ -16927,6 +16674,10 @@
   "gh:raulkelly/driving-empire-roblox-script": {
    "stars": 290,
    "t": "2026-11-28T04:39:45+00:00"
+  },
+  "gh:raulsidorov/langtool-premium": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:raven8546/directdraw-compatibility-wrapper": {
    "stars": 1143,
@@ -16956,6 +16707,10 @@
    "stars": 291,
    "t": "2026-11-06T03:21:12+00:00"
   },
+  "gh:raymondsantoso77/atlas-vpn-premium": {
+   "stars": 323,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:rayoade27-ux/ultra-edit-desktop": {
    "stars": 479,
    "t": "2026-11-10T04:34:12+00:00"
@@ -16973,8 +16728,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:readmet3xt-lab/foxhound": {
-   "stars": 2203,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3193,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:realbranch418/on1-photo-raw-win": {
    "stars": 377,
@@ -16989,8 +16744,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:rebecca36334/upscayl-local-ai": {
-   "stars": 216,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 207,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rebeccahakansson/blox-fruits-script": {
    "stars": 271,
@@ -17000,13 +16755,13 @@
    "stars": 397,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:rectorwrench/ozone-12-advanced": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:recursive-oss/rec": {
    "stars": 282,
    "t": "2026-11-10T04:34:12+00:00"
+  },
+  "gh:red-old-code/plugin-alliance-brainworx-bx-digital-v3": {
+   "stars": 310,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:red2076-arch/waifu2x-image-upscaler-windows": {
    "stars": 1687,
@@ -17029,8 +16784,8 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:reeves403/uncensored-fp8": {
-   "stars": 197,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 191,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:renakoni/voicebox": {
    "stars": 170,
@@ -17052,9 +16807,17 @@
    "stars": 560,
    "t": "2026-11-23T03:39:44+00:00"
   },
+  "gh:reponodesmall07/streamlabs-desktop-prime": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:repoonline90/vegas-pro-20-win": {
    "stars": 377,
    "t": "2026-11-23T03:39:44+00:00"
+  },
+  "gh:repoteamworks23/ulysses-25": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rerun-build/rerun": {
    "stars": 592,
@@ -17076,6 +16839,10 @@
    "stars": 200,
    "t": "2026-11-06T03:21:12+00:00"
   },
+  "gh:reterrydavis/revictory": {
+   "stars": 549,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:retropineaple/forbiddenitlwm": {
    "stars": 116,
    "t": "2026-11-13T03:20:54+00:00"
@@ -17092,13 +16859,13 @@
    "stars": 399,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:rextail-ai/lessloc": {
-   "stars": 109,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:reyes1126/topaz-video-ai": {
    "stars": 270,
    "t": "2026-11-28T04:39:45+00:00"
+  },
+  "gh:reynoldsluis/plugin-alliance-shadow-hills": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rhfbgfgfdg999999/3d-printer-live": {
    "stars": 209,
@@ -17113,8 +16880,8 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:rickhayashi296/codex-executor-luau": {
-   "stars": 515,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 498,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ridgecobblerslide/windows-animated-wallpapers": {
    "stars": 119,
@@ -17128,17 +16895,17 @@
    "stars": 1272,
    "t": "2026-11-18T04:08:04+00:00"
   },
-  "gh:rimwheelwright/axie-infinity-bot": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:rishabhallen/witcher-3-trainer-mod-menu": {
    "stars": 284,
    "t": "2026-11-28T04:39:45+00:00"
   },
   "gh:ritureynolds/as-ssd-benchmark-2": {
-   "stars": 211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 305,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:rituwijaya/topaz-video-ai-5": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:riven-639/windows-dwm-blur-glass-customizer": {
    "stars": 1323,
@@ -17151,6 +16918,10 @@
   "gh:riveran0226/windows-explorer-blur-mica": {
    "stars": 1950,
    "t": "2026-12-01T11:40:20+00:00"
+  },
+  "gh:rivercloudapi4686/waveform-pro-13": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rivet-dev/open-orange": {
    "stars": 661,
@@ -17180,6 +16951,14 @@
    "stars": 307,
    "t": "2026-11-28T04:39:45+00:00"
   },
+  "gh:rizkim4rtins66/mcdsp-e670-v7": {
+   "stars": 320,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:rizkim4rtins66/mcdsp-fb-6500-v7": {
+   "stars": 324,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:rjain655/apex-legends-cheat": {
    "stars": 279,
    "t": "2026-11-28T04:39:45+00:00"
@@ -17187,10 +16966,6 @@
   "gh:roadboltspire/fl-studio": {
    "stars": 220,
    "t": "2026-11-08T02:17:51+00:00"
-  },
-  "gh:roadgrenadier/coreldraw": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:roagu1lar/autodesk-fusion-360-win": {
    "stars": 389,
@@ -17201,8 +16976,8 @@
    "t": "2026-11-19T04:03:56+00:00"
   },
   "gh:robbyant/lingbot-map-v2": {
-   "stars": 593,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 634,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:robbyant/lingbot-touch": {
    "stars": 544,
@@ -17212,9 +16987,9 @@
    "stars": 244,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:robertnisipeanu/mgu-store": {
-   "stars": 275,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:robertomoore/drake-tax-2026": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:robertsjunior/fonetrans-desktop-setup": {
    "stars": 1200,
@@ -17224,9 +16999,17 @@
    "stars": 334,
    "t": "2026-11-26T04:53:46+00:00"
   },
+  "gh:rochatushar/goodhertz-tupe": {
+   "stars": 322,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:rockford007/xyplorer-file-manager": {
    "stars": 336,
    "t": "2026-11-27T04:54:37+00:00"
+  },
+  "gh:rockfoxwarm/gigabyte-rgb-fusion-2": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rockprotectorgraph/dxo-photolab-10": {
    "stars": 399,
@@ -17245,8 +17028,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:rogeliovillanueva93/obsidian-utility": {
-   "stars": 356,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 340,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rokonx/catia-cad": {
    "stars": 336,
@@ -17276,6 +17059,10 @@
    "stars": 257,
    "t": "2026-11-30T04:05:56+00:00"
   },
+  "gh:ronalde2781/pictory-ai-pro": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:roninteeliminate/unlocktool": {
    "stars": 301,
    "t": "2026-11-06T03:21:12+00:00"
@@ -17293,12 +17080,8 @@
    "t": "2026-11-06T03:21:12+00:00"
   },
   "gh:root0ne/gguf-radar": {
-   "stars": 560,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:ropepotterrhythm/easy-worship": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 616,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rorodev6/victory-nvidia-megafork": {
    "stars": 213,
@@ -17312,10 +17095,6 @@
    "stars": 285,
    "t": "2026-11-19T04:03:56+00:00"
   },
-  "gh:routemonarch/frp-unlock-tool": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:routerhubsi/openrouter-alternative": {
    "stars": 136,
    "t": "2026-11-09T02:33:07+00:00"
@@ -17328,9 +17107,13 @@
    "stars": 1146,
    "t": "2026-12-01T11:40:20+00:00"
   },
+  "gh:roy4794/genmo-ai-pro": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:rparagon/launcher-do-rafa": {
-   "stars": 342,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 392,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:rshacudevidro/larpercord": {
    "stars": 213,
@@ -17347,10 +17130,6 @@
   "gh:rubenhassid1/remake": {
    "stars": 212,
    "t": "2026-11-04T02:58:16+00:00"
-  },
-  "gh:rudderlabs/devbox": {
-   "stars": 268,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:ruiz1341/gitkraken-pro-win": {
    "stars": 382,
@@ -17436,9 +17215,17 @@
    "stars": 153,
    "t": "2026-11-21T03:52:40+00:00"
   },
+  "gh:s0ftcli67/canon-dpp-express-pro": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:s1dashu/quiet-md": {
    "stars": 1184,
    "t": "2026-11-07T02:39:51+00:00"
+  },
+  "gh:s3gomez/steelseries-engine-3": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:s4ndseadev/after-effects-2026-win": {
    "stars": 384,
@@ -17447,6 +17234,10 @@
   "gh:sa4hnd/youdash": {
    "stars": 208,
    "t": "2026-11-20T03:56:00+00:00"
+  },
+  "gh:saad-vu4/fastcopy-5-pro": {
+   "stars": 311,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:saddle-garden/velocity-roblox-executor": {
    "stars": 307,
@@ -17457,12 +17248,16 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:sah1nmichael05/sandra-platinum-2026": {
-   "stars": 214,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sahenjp/rustxng": {
    "stars": 871,
    "t": "2026-11-07T02:39:51+00:00"
+  },
+  "gh:sahin2003/sage-50-accounting-2026": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:saifuller/windsurf-editor-session-manager-win64": {
    "stars": 266,
@@ -17557,8 +17352,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:samlheath/ldsr-portable-x64": {
-   "stars": 283,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 278,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:samrasmail681-sys/solana-pump-fun-sniper-bot": {
    "stars": 213,
@@ -17580,9 +17375,17 @@
    "stars": 279,
    "t": "2026-11-30T04:05:56+00:00"
   },
+  "gh:sanchezcatherine/hola-vpn-plus": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:sanders3803/fivem-cheat": {
    "stars": 296,
    "t": "2026-11-28T04:39:45+00:00"
+  },
+  "gh:sandersxiang/vectorworks-landmark-2026": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sandflow-ai/sand3d": {
    "stars": 2235,
@@ -17636,6 +17439,10 @@
    "stars": 154,
    "t": "2026-11-21T03:52:40+00:00"
   },
+  "gh:sarikasokolov/spitfire-albion-colossus": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:sarpstar/cinecode": {
    "stars": 1614,
    "t": "2026-11-09T02:33:07+00:00"
@@ -17660,6 +17467,10 @@
    "stars": 819,
    "t": "2026-11-11T02:41:13+00:00"
   },
+  "gh:saurabhonline1996/hyperx-ngenuity": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:savagesectorpattern/exitlag": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
@@ -17667,6 +17478,10 @@
   "gh:saya50775/ghostty-terminal-multiplexer": {
    "stars": 213,
    "t": "2026-11-29T03:38:18+00:00"
+  },
+  "gh:sazheng70/izotope-tonal-balance": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sblanchard352/overwatch-2-cheat": {
    "stars": 306,
@@ -17724,6 +17539,14 @@
    "stars": 248,
    "t": "2026-11-22T02:57:41+00:00"
   },
+  "gh:scottworks/logic-pro-windows": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:script-lab-true-35/bruno-desktop-pro": {
+   "stars": 322,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:sdcb/simdcodecs": {
    "stars": 131,
    "t": "2026-11-13T03:20:54+00:00"
@@ -17757,8 +17580,8 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:seleniumartifact/t2i-fp8": {
-   "stars": 284,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 279,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:senpaispider664/3ds-max-modeling-suite": {
    "stars": 213,
@@ -17771,10 +17594,6 @@
   "gh:sentinelsoldierprize/minecraft-afk-bot": {
    "stars": 119,
    "t": "2026-11-13T03:20:54+00:00"
-  },
-  "gh:sentrydrispanner/cubase": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:sentrylyadefeat/foneazy-mobile": {
    "stars": 400,
@@ -17828,9 +17647,17 @@
    "stars": 392,
    "t": "2026-11-23T03:39:44+00:00"
   },
+  "gh:serkanstewart/invideo-ai-pro": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:servantsieve/roblox-account-manager-multi-account-tool": {
    "stars": 119,
    "t": "2026-11-13T03:20:54+00:00"
+  },
+  "gh:servercodesmall/uberduck-pro-2026": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:serveroshq/panel": {
    "stars": 800,
@@ -17871,10 +17698,6 @@
   "gh:shacklepilothunt/glary-utilities-pro": {
    "stars": 398,
    "t": "2026-11-09T02:33:07+00:00"
-  },
-  "gh:shagg88/cogbox": {
-   "stars": 328,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:shahdahmedss90-blip/avast-internet-security-suite": {
    "stars": 103,
@@ -17924,9 +17747,9 @@
    "stars": 153,
    "t": "2026-11-21T03:52:40+00:00"
   },
-  "gh:sharpfirenet/data-grip": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:shashanks44/play-ht-pro-2026": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:shayannazar84-hero/honkai-star-rail-companion-suite": {
    "stars": 1200,
@@ -17936,10 +17759,6 @@
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:sheetlovebirdspanner/exitlag": {
-   "stars": 203,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:sheikahmedraja/voice-mod-media-tool": {
    "stars": 479,
    "t": "2026-11-10T04:34:12+00:00"
@@ -17947,6 +17766,10 @@
   "gh:shellsmall/mathway-premium-win": {
    "stars": 390,
    "t": "2026-11-23T03:39:44+00:00"
+  },
+  "gh:shellsolutions83/alibre-atom-3d-2026": {
+   "stars": 310,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sheltercosmo/rilldex-rl-studio": {
    "stars": 80,
@@ -17957,12 +17780,8 @@
    "t": "2026-11-13T03:20:54+00:00"
   },
   "gh:sherwinvishesh/clara": {
-   "stars": 344,
-   "t": "2026-12-01T11:40:20+00:00"
-  },
-  "gh:shieldeldercontract/honeypot-detector": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
+   "stars": 723,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:shinefinancialstrut/game-server-route-racer": {
    "stars": 375,
@@ -17996,6 +17815,10 @@
    "stars": 383,
    "t": "2026-11-23T03:39:44+00:00"
   },
+  "gh:shortwolfeast/maxon-redshift-2026": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:shravanxx/signal-ai-chatbot": {
    "stars": 213,
    "t": "2026-11-29T03:38:18+00:00"
@@ -18024,10 +17847,6 @@
    "stars": 200,
    "t": "2026-11-03T03:53:37+00:00"
   },
-  "gh:sidestonetrap/sonyvegas": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:sidhu11/soundpad-desktop-setup": {
    "stars": 479,
    "t": "2026-11-10T04:34:12+00:00"
@@ -18041,8 +17860,8 @@
    "t": "2026-11-24T06:54:00+00:00"
   },
   "gh:sienna247/binance-trading-bot-sniper": {
-   "stars": 381,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 371,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:signcluengine/onchain-money-trail-analyzer": {
    "stars": 173,
@@ -18144,6 +17963,10 @@
    "stars": 384,
    "t": "2026-11-23T03:39:44+00:00"
   },
+  "gh:small-owl-commit/slate-digital-fg-eq-2": {
+   "stars": 311,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:smarkyie/nsp-box": {
    "stars": 498,
    "t": "2026-11-06T03:21:12+00:00"
@@ -18155,6 +17978,10 @@
   "gh:smhanov/agentloop": {
    "stars": 143,
    "t": "2026-11-13T03:20:54+00:00"
+  },
+  "gh:smirnovpallavi/ansys-discovery-2026": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:smith6860/in-this-world-script-hub": {
    "stars": 281,
@@ -18204,6 +18031,14 @@
    "stars": 300,
    "t": "2026-11-04T02:58:16+00:00"
   },
+  "gh:sofalej1/voicemod-studio-2026": {
+   "stars": 310,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:sofiamukherjee/antares-auto-tune-pro-x": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:sofixleon-arch/ai--manus": {
    "stars": 193,
    "t": "2026-11-24T06:54:00+00:00"
@@ -18229,8 +18064,8 @@
    "t": "2026-11-04T02:58:16+00:00"
   },
   "gh:sol1560/captae": {
-   "stars": 1606,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1767,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:solderpupabridge/mutuals-osint-social-connections": {
    "stars": 244,
@@ -18273,8 +18108,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:sophiaharden384/smooth-workflow-local-ai": {
-   "stars": 206,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 200,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:soramaruu/deadlock-counterpicker": {
    "stars": 213,
@@ -18317,16 +18152,16 @@
    "t": "2026-11-20T03:56:00+00:00"
   },
   "gh:sous-labs/songe": {
-   "stars": 1211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1243,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:southstarwarm02/aomei-partition-assistant-pro-10": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:soyeonkaraca/no-mercy-trainer-mod-menu": {
    "stars": 289,
    "t": "2026-11-28T04:39:45+00:00"
-  },
-  "gh:spacecookobliterate/imei-repair": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:sparkofspike/brain4agent": {
    "stars": 158,
@@ -18339,14 +18174,6 @@
   "gh:speedydx/delta-force-trainer": {
    "stars": 336,
    "t": "2026-11-27T04:54:37+00:00"
-  },
-  "gh:speedzyaminaret/unlocktool": {
-   "stars": 308,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
-  "gh:spencernorton/armiger": {
-   "stars": 88,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:speridlabs/idol-sdk": {
    "stars": 1145,
@@ -18413,8 +18240,8 @@
    "t": "2026-11-13T03:20:54+00:00"
   },
   "gh:ssbullock/pcb-layout-llm": {
-   "stars": 163,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 165,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sshah03/recalc": {
    "stars": 73,
@@ -18432,21 +18259,17 @@
    "stars": 335,
    "t": "2026-11-27T04:54:37+00:00"
   },
+  "gh:stackfastpixel/dxo-photolab-7-elite": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:stadiumsensei/microsoft-visio": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:stalkerbincover/adobe-acrobat-pro": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:stalkerswifthub/discord-quest-completer": {
    "stars": 469,
    "t": "2026-11-03T03:53:37+00:00"
-  },
-  "gh:stallionidentify/wondshare-recoverit": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:stancaedy10-glitch/ai--manus": {
    "stars": 202,
@@ -18472,6 +18295,10 @@
    "stars": 205,
    "t": "2026-11-08T02:17:51+00:00"
   },
+  "gh:starnorth1994/logitech-ghub-2026": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:starswallow/lessloc": {
    "stars": 72,
    "t": "2026-11-07T02:39:51+00:00"
@@ -18484,25 +18311,21 @@
    "stars": 152,
    "t": "2026-11-03T03:53:37+00:00"
   },
-  "gh:startluxlabs/startlux-prism": {
-   "stars": 229,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:starx237/readable-ai-writing": {
+   "stars": 328,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:staryone/motlab": {
    "stars": 356,
    "t": "2026-11-22T02:57:41+00:00"
   },
   "gh:statorwander4815/reaper-daw": {
-   "stars": 543,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 521,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:steelunion/dsh-confirm-gate": {
    "stars": 97,
    "t": "2026-11-06T03:21:12+00:00"
-  },
-  "gh:steersmanstronghold/windows-optimizer": {
-   "stars": 400,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:stefaniegray/barber-empire-roblox-script": {
    "stars": 287,
@@ -18536,6 +18359,10 @@
    "stars": 137,
    "t": "2026-11-13T03:20:54+00:00"
   },
+  "gh:stevenr865/plugin-alliance-shadow-hills-mastering": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:stevens-katherine04/descript-win": {
    "stars": 380,
    "t": "2026-11-23T03:39:44+00:00"
@@ -18553,8 +18380,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:stonemillkeystone33/nsp-box-emulator-x64": {
-   "stars": 680,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 658,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:stonemonitor/whale-tracker": {
    "stars": 200,
@@ -18564,13 +18391,9 @@
    "stars": 200,
    "t": "2026-11-06T03:21:12+00:00"
   },
-  "gh:stopchainsound/fabfilter-pro": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:stormbrawlersack/legwork-osint-ai-investigator": {
-   "stars": 227,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 225,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:stormdreamfoyer/movavi-photo-editor": {
    "stars": 396,
@@ -18648,6 +18471,10 @@
    "stars": 102,
    "t": "2026-11-13T03:20:54+00:00"
   },
+  "gh:sulli8873/kitty-terminal-pro": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:sulphurs16/regaliant": {
    "stars": 529,
    "t": "2026-11-29T03:38:18+00:00"
@@ -18667,6 +18494,10 @@
   "gh:superdatacastle/musicmakerunlimited": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
+  },
+  "gh:superultrainc/pods": {
+   "stars": 323,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:superwardenseek/discord-server-raider": {
    "stars": 301,
@@ -18692,9 +18523,17 @@
    "stars": 330,
    "t": "2026-11-06T03:21:12+00:00"
   },
+  "gh:surya-alekseev-1994/zellij-pro": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:suryacode04/jasper-ai-win": {
    "stars": 377,
    "t": "2026-11-23T03:39:44+00:00"
+  },
+  "gh:susanwojcik2004/dreamweaver-2026": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:swapnalikanade/trion-protocol": {
    "stars": 212,
@@ -18717,12 +18556,12 @@
    "t": "2026-11-12T03:44:24+00:00"
   },
   "gh:swordpdf/ps5-mvfg": {
-   "stars": 314,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 416,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sybil-solutions/inference-optimisation-skill": {
-   "stars": 3013,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 3064,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:sybil-solutions/skill-distill": {
    "stars": 938,
@@ -18740,25 +18579,25 @@
    "stars": 1347,
    "t": "2026-11-18T04:08:04+00:00"
   },
+  "gh:syncproxybyte/crystaldiskinfo-pro": {
+   "stars": 319,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:synna65/aida64-engineer-7": {
-   "stars": 204,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ta0p1/resolvelab": {
    "stars": 104,
    "t": "2026-11-09T02:33:07+00:00"
-  },
-  "gh:taboogunnerduel/claude-jailbreak-prompt": {
-   "stars": 204,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:tabookhandawn/interchange-osint-cross-chain-tracing": {
    "stars": 240,
    "t": "2026-11-19T04:03:56+00:00"
   },
   "gh:taboospecialistblade/ai--manus2.0": {
-   "stars": 210,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 211,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tagphasearcade/tiktok-uploader": {
    "stars": 431,
@@ -18813,8 +18652,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:tantivyassembly/american-truck-simulator-companion-x64": {
-   "stars": 582,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 566,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tarantulacorrect/github-copilot-app": {
    "stars": 376,
@@ -18847,6 +18686,10 @@
   "gh:taynangt/vice-tay": {
    "stars": 474,
    "t": "2026-12-01T11:40:20+00:00"
+  },
+  "gh:tcelik6/reshade-6-pro": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:teakcode837/skyrim-together-multiplayer": {
    "stars": 1124,
@@ -18904,10 +18747,6 @@
    "stars": 213,
    "t": "2026-11-29T03:38:18+00:00"
   },
-  "gh:tempestemperorestate/monero-miner": {
-   "stars": 379,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:tempofaengage/unlocktool": {
    "stars": 301,
    "t": "2026-11-03T03:53:37+00:00"
@@ -18918,7 +18757,7 @@
   },
   "gh:tensorfish/squid5090": {
    "stars": 277,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:teo271/private-internet-gateway-vpn": {
    "stars": 335,
@@ -18932,10 +18771,6 @@
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:teraus111/web3-agent-kit-solana-trading": {
-   "stars": 160,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:terminusriindicate/pump-fun": {
    "stars": 397,
    "t": "2026-11-09T02:33:07+00:00"
@@ -18943,6 +18778,14 @@
   "gh:termitepeace/drfoneunlock": {
    "stars": 200,
    "t": "2026-11-05T03:24:33+00:00"
+  },
+  "gh:terryg50/picpick-pro": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:terrysolutions/lightshot-pro": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tesfayehansen835/comfyui-triton-windows-cuda-x64": {
    "stars": 340,
@@ -18956,6 +18799,10 @@
    "stars": 153,
    "t": "2026-11-21T03:52:40+00:00"
   },
+  "gh:tgibson62/civil-3d-2026": {
+   "stars": 320,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:th0rgal/satmux": {
    "stars": 1058,
    "t": "2026-11-13T03:20:54+00:00"
@@ -18963,6 +18810,10 @@
   "gh:thakur4167/visual-studio-pro-win": {
    "stars": 377,
    "t": "2026-11-23T03:39:44+00:00"
+  },
+  "gh:thakurjames/parallels-desktop-19-pro": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:thakurnadish5/whale-tracker-desktop": {
    "stars": 479,
@@ -18985,8 +18836,8 @@
    "t": "2026-11-05T03:24:33+00:00"
   },
   "gh:thebodytheory01-commits/final-round-ai-desktop": {
-   "stars": 212,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 163,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:thecoderrrer/ai-manus": {
    "stars": 92,
@@ -19003,6 +18854,10 @@
   "gh:theonlyoneexocctical-beep/cellebrite-ufed-setup": {
    "stars": 1200,
    "t": "2026-11-12T03:44:24+00:00"
+  },
+  "gh:theresamorozov/pro-writing-aid-premium": {
+   "stars": 319,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:theresayamada9716/dale-and-dawson-trainer-mod-menu": {
    "stars": 285,
@@ -19109,16 +18964,20 @@
    "t": "2026-11-15T02:31:06+00:00"
   },
   "gh:titisseptian-ss/omniroute-explorer": {
-   "stars": 212,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 164,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tngshoo/agentcase-lab": {
    "stars": 163,
    "t": "2026-11-08T02:17:51+00:00"
   },
+  "gh:tobennapavlov73/character-animator-2026": {
+   "stars": 321,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:tobywang1996/animon": {
-   "stars": 182,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 202,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:token-gate-llms/tokengate": {
    "stars": 114,
@@ -19127,6 +18986,10 @@
   "gh:tolgagonzalez275/practical-basketball-roblox-script": {
    "stars": 286,
    "t": "2026-11-28T04:39:45+00:00"
+  },
+  "gh:tolgaorlov3364/cheat-engine-pro-7": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tom-silva-2098p8/xeno-bootstrapper-unc-94-luau-environment-portable-x64": {
    "stars": 331,
@@ -19173,8 +19036,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:tonephorepair/ai--manus2.0": {
-   "stars": 211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 212,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:toneprotectorsolve48/drift-doctor": {
    "stars": 146,
@@ -19194,11 +19057,11 @@
   },
   "gh:topapothecarycanal/ai--manus2.0": {
    "stars": 220,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:topconstableinlet67/ai--manus2.0": {
    "stars": 216,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:topconstableinlet67/github-copilot-app": {
    "stars": 373,
@@ -19214,7 +19077,7 @@
   },
   "gh:toppatronweave/ai--manus2.0": {
    "stars": 219,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:toppatronweave/github-copilot-app": {
    "stars": 379,
@@ -19293,8 +19156,8 @@
    "t": "2026-11-09T02:33:07+00:00"
   },
   "gh:trackersnailgrip/ai--manus2.0": {
-   "stars": 211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 212,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:trackersnailgrip/github-copilot-app": {
    "stars": 383,
@@ -19321,8 +19184,8 @@
    "t": "2026-11-03T03:53:37+00:00"
   },
   "gh:trapbladesmith/ai--manus2.0": {
-   "stars": 211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 212,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:trapbladesmith/github-copilot-app": {
    "stars": 377,
@@ -19336,10 +19199,6 @@
    "stars": 373,
    "t": "2026-11-20T03:56:00+00:00"
   },
-  "gh:trappenguinhammer/adobe-substance-3d": {
-   "stars": 301,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:travis4951/overwatch-cheat": {
    "stars": 304,
    "t": "2026-12-01T11:40:20+00:00"
@@ -19347,6 +19206,14 @@
   "gh:treasurerrepresent/rx-11-audio-editor": {
    "stars": 397,
    "t": "2026-11-09T02:33:07+00:00"
+  },
+  "gh:tree-kernel-west-02/v-ray-7": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:treepatchtrue9785/magpie-upscaler-pro": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tremorbuffalospire/iptv_player_2.0": {
    "stars": 381,
@@ -19374,7 +19241,7 @@
   },
   "gh:trooperfilter/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tropicalcount/cubase": {
    "stars": 201,
@@ -19384,13 +19251,13 @@
    "stars": 383,
    "t": "2026-11-12T03:44:24+00:00"
   },
-  "gh:truckerimplode/adobe-indesign": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:truedefenderrouter/github-copilot-app": {
    "stars": 660,
    "t": "2026-11-15T02:31:06+00:00"
+  },
+  "gh:truelabslong/asus-armoury-crate": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:truesand8603/beyond-compare-4-win": {
    "stars": 393,
@@ -19399,6 +19266,10 @@
   "gh:trustno1-coder/victory-nvidia": {
    "stars": 11200,
    "t": "2026-12-01T11:40:20+00:00"
+  },
+  "gh:tshadofr/leila": {
+   "stars": 463,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tss878/delta-executor-toolkit": {
    "stars": 1295,
@@ -19415,6 +19286,10 @@
   "gh:tukfefkoutbdvorfb-wq/data-grip-modifier": {
    "stars": 334,
    "t": "2026-11-27T04:54:37+00:00"
+  },
+  "gh:tukowalczyk/speccy-pro-2026": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tuotuolyu/foresightsafety-vla": {
    "stars": 85,
@@ -19438,7 +19313,11 @@
   },
   "gh:turtlereside/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:tusharh619/advanced-ip-scanner-2": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:tutuhpp077/multi-monitor-configuration-utility": {
    "stars": 332,
@@ -19460,6 +19339,10 @@
    "stars": 369,
    "t": "2026-11-28T04:39:45+00:00"
   },
+  "gh:tylerpolat/toggl-track-premium": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:typegladiatorrepair/serato-dj-pro": {
    "stars": 395,
    "t": "2026-11-09T02:33:07+00:00"
@@ -19470,7 +19353,7 @@
   },
   "gh:typetyrantscheme/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:typhoonflame/slideshow-video-maker": {
    "stars": 400,
@@ -19497,8 +19380,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:ultimateakiln/ai--manus2.0": {
-   "stars": 211,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 212,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:umair/stalemap": {
    "stars": 110,
@@ -19528,6 +19411,10 @@
    "stars": 1328,
    "t": "2026-11-29T03:38:18+00:00"
   },
+  "gh:umesh-mishra72/slate-digital-fg-dyn-3": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:uncensoredlabs/uncensored-ai-api": {
    "stars": 874,
    "t": "2026-11-06T03:21:12+00:00"
@@ -19556,17 +19443,13 @@
    "stars": 401,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:upgradekrodefeat30/dft-pro": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:upland455/stable-cascade-stage-c-portable": {
    "stars": 298,
    "t": "2026-12-01T11:40:20+00:00"
   },
   "gh:uplandmiller/claude-code-cli-studio-x64": {
-   "stars": 509,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 492,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:uppergunsmithshack/sp-flash-tool": {
    "stars": 400,
@@ -19608,6 +19491,10 @@
    "stars": 469,
    "t": "2026-11-11T02:41:13+00:00"
   },
+  "gh:vadim-polat/lindell-audio-350-mk-ii": {
+   "stars": 310,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:vaibhaav-tiwari/deepseek-v3-jax": {
    "stars": 257,
    "t": "2026-11-19T04:03:56+00:00"
@@ -19616,9 +19503,9 @@
    "stars": 278,
    "t": "2026-11-20T03:56:00+00:00"
   },
-  "gh:vaishantsah/watson-ai-osint-all-in-one": {
-   "stars": 360,
-   "t": "2026-11-02T02:19:39+00:00"
+  "gh:vaibhaverdogan/genmo-ai-pro": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:valentderah/totk-pc-recomp": {
    "stars": 4549,
@@ -19657,8 +19544,8 @@
    "t": "2026-11-06T03:21:12+00:00"
   },
   "gh:vellumkilnwork9432/net-snmp-portable": {
-   "stars": 355,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 341,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:velocitychiefgrow/reason-14": {
    "stars": 200,
@@ -19688,10 +19575,6 @@
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
   },
-  "gh:vertexnyucontrol/aida-64-extreme": {
-   "stars": 200,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:veshah/quillbot-premium-win": {
    "stars": 387,
    "t": "2026-11-23T03:39:44+00:00"
@@ -19704,9 +19587,13 @@
    "stars": 287,
    "t": "2026-11-28T04:39:45+00:00"
   },
+  "gh:vi5antoso86/splice-studio": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:viante-ai/face-recognition": {
    "stars": 380,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:viante-ai/face-recognition-sdk": {
    "stars": 250,
@@ -19760,6 +19647,10 @@
    "stars": 1090,
    "t": "2026-11-12T03:44:24+00:00"
   },
+  "gh:vikaduon/xln-audio-xo": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:vikas-sketch/ads-blocker-desktop": {
    "stars": 479,
    "t": "2026-11-10T04:34:12+00:00"
@@ -19771,10 +19662,6 @@
   "gh:villagefrogconverter/unlockgo": {
    "stars": 400,
    "t": "2026-11-09T02:33:07+00:00"
-  },
-  "gh:villagers654/venture": {
-   "stars": 241,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:vinicius-perez/windows-optimizer": {
    "stars": 334,
@@ -19792,17 +19679,13 @@
    "stars": 339,
    "t": "2026-11-27T04:54:37+00:00"
   },
-  "gh:violetcabbieenchant/glary-utilities-pro": {
-   "stars": 300,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:violetkomodolimit/ai--manus2.0": {
-   "stars": 213,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 214,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:violetnyudress/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:virtualechoworkshop/ultra-iso": {
    "stars": 400,
@@ -19814,7 +19697,7 @@
   },
   "gh:visionbeyondtrack/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:visioncranedolmen/uttorent": {
    "stars": 400,
@@ -19826,11 +19709,11 @@
   },
   "gh:visionwormstudio/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:vistagrove86/cherry-studio-llm-local-ai": {
-   "stars": 198,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 193,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:vitalymukherjee92/lightroom-classic-win": {
    "stars": 392,
@@ -19841,16 +19724,16 @@
    "t": "2026-11-27T04:54:37+00:00"
   },
   "gh:vix0e0e/victory-lite": {
-   "stars": 389,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 442,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:vixhal-baraiya/qwenfs": {
    "stars": 96,
    "t": "2026-11-13T03:20:54+00:00"
   },
   "gh:vktory6/vktory": {
-   "stars": 333,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 369,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:vladimirz22821/escape-da-cave-roblox-script": {
    "stars": 278,
@@ -19876,13 +19759,17 @@
    "stars": 286,
    "t": "2026-11-30T04:05:56+00:00"
   },
+  "gh:volkankulkarni49/fabfilter-pro-l-2": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:volkov-ping/camtasia-win": {
    "stars": 386,
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:vortexhostfeel/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:voyager-so/vork": {
    "stars": 1359,
@@ -19910,15 +19797,23 @@
   },
   "gh:w1ccc/sap-data-mcp": {
    "stars": 202,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:wahyud2000/vectorworks-fundamentals-2026": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:walkerel1f/everything-1-5": {
+   "stars": 319,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:walkerjoko/lovo-ai-pro-2026": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wallbycontact/java-mod-rust-port-tool": {
    "stars": 396,
    "t": "2026-11-09T02:33:07+00:00"
-  },
-  "gh:wallvanquisherwharf/on1-photo-raw-max": {
-   "stars": 203,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:walrusmomentum/voicemod": {
    "stars": 398,
@@ -19929,8 +19824,8 @@
    "t": "2026-11-23T03:39:44+00:00"
   },
   "gh:wangdev0/ebti": {
-   "stars": 1076,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1161,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wanghao-sunsky/cs329z-chinese": {
    "stars": 612,
@@ -19956,6 +19851,10 @@
    "stars": 288,
    "t": "2026-11-28T04:39:45+00:00"
   },
+  "gh:warmappnew66/xln-audio-addictive-drums-2": {
+   "stars": 312,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:warriorremember/iptv_player_2.0": {
    "stars": 672,
    "t": "2026-11-15T02:31:06+00:00"
@@ -19966,7 +19865,7 @@
   },
   "gh:watchlespeed/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:watchtower4875/jupiter-v6-arbitrage-bot-cli-x64": {
    "stars": 251,
@@ -20018,15 +19917,19 @@
   },
   "gh:weightcashiercupola/gemini-config-checker-": {
    "stars": 255,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:weirussell/readcube-papers": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:weldbladesmithwharf/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:werewolfemuhub/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:werewolfvapor61/ads-blocker": {
    "stars": 194,
@@ -20041,8 +19944,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:wespreadjam/openaeo": {
-   "stars": 414,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 754,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:westlightningmove/ai--manus": {
    "stars": 187,
@@ -20054,19 +19957,15 @@
   },
   "gh:westlocksmithspout/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wezterp/daemon-pro": {
    "stars": 336,
    "t": "2026-11-27T04:54:37+00:00"
   },
-  "gh:whaledisclose/ableton-live-12": {
-   "stars": 201,
-   "t": "2026-11-02T02:19:39+00:00"
-  },
   "gh:wharfbouldercolander/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wheatear25/pump-fun-volume-bot-mev-x64": {
    "stars": 251,
@@ -20084,9 +19983,17 @@
    "stars": 424,
    "t": "2026-11-08T02:17:51+00:00"
   },
+  "gh:wijay2174/ptc-creo-sketch-3": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:wijdanqamhawi2/xshell-terminal-emulator": {
    "stars": 102,
    "t": "2026-11-13T03:20:54+00:00"
+  },
+  "gh:williamgao43/polyverse-gatekeeper": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:williammedia9334/ccleaner-ultimate-win": {
    "stars": 379,
@@ -20120,9 +20027,13 @@
    "stars": 266,
    "t": "2026-11-03T03:53:37+00:00"
   },
+  "gh:windbyteapp/veed-desktop-pro": {
+   "stars": 311,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:windgatorrise37/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:windows-gpu-unlock/windows-gpu-unlock": {
    "stars": 2008,
@@ -20130,7 +20041,7 @@
   },
   "gh:windowstaffgate11/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wingcastersanctify/rob-run-mod-private": {
    "stars": 353,
@@ -20138,7 +20049,7 @@
   },
   "gh:wingdatavacuum/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:winnerbrokerbarrow/ai--manus": {
    "stars": 188,
@@ -20150,11 +20061,11 @@
   },
   "gh:winnerspecialist/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wireprovostpucker/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wiselnn570/co-design-bench": {
    "stars": 118,
@@ -20162,7 +20073,7 @@
   },
   "gh:wisemeadowlarkspike/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wispbyte-28/mesh-network-vpn-windows": {
    "stars": 1146,
@@ -20188,6 +20099,10 @@
    "stars": 386,
    "t": "2026-11-23T03:39:44+00:00"
   },
+  "gh:wojcikjames/spybot-search-destroy": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:wolf4377/directx-game-enhancer": {
    "stars": 1112,
    "t": "2026-12-01T11:40:20+00:00"
@@ -20212,6 +20127,14 @@
    "stars": 200,
    "t": "2026-11-04T02:58:16+00:00"
   },
+  "gh:woodsmartin/animate-2026": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:worksbranchkernel/corsair-icue-5": {
+   "stars": 310,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:worksdepl0y/bbc-symphony-orchestra-win": {
    "stars": 385,
    "t": "2026-11-23T03:39:44+00:00"
@@ -20231,6 +20154,10 @@
   "gh:woyun520/pixel-gif-sticker-pack": {
    "stars": 564,
    "t": "2026-11-07T02:39:51+00:00"
+  },
+  "gh:wozniakandres/endnote-21": {
+   "stars": 316,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wquguru/cicada": {
    "stars": 1560,
@@ -20258,7 +20185,7 @@
   },
   "gh:wyrmclimbermanacle/gemini-config-checker-": {
    "stars": 253,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:wyrmspongehaul/quant-trading-bot": {
    "stars": 300,
@@ -20267,6 +20194,10 @@
   "gh:wzc520pyfm/gen-ai-pose-image": {
    "stars": 332,
    "t": "2026-11-04T02:58:16+00:00"
+  },
+  "gh:wzc520pyfm/open-intelligent-ui": {
+   "stars": 207,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:xavier442/pump-fun-desktop": {
    "stars": 1200,
@@ -20380,6 +20311,10 @@
    "stars": 379,
    "t": "2026-11-23T03:39:44+00:00"
   },
+  "gh:yaw4482/rider-2026-3-pro": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:ybblab/jiumi": {
    "stars": 427,
    "t": "2026-11-19T04:03:56+00:00"
@@ -20387,6 +20322,10 @@
   "gh:yc-software/minecraft-agent-harness": {
    "stars": 226,
    "t": "2026-11-18T04:08:04+00:00"
+  },
+  "gh:ydang186/newfangled-saturate": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:yeimypena59500-cell/win11-customizer-suite": {
    "stars": 213,
@@ -20398,7 +20337,7 @@
   },
   "gh:yellowlaborermarket/gemini-config-checker-": {
    "stars": 256,
-   "t": "2026-12-01T11:40:20+00:00"
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:yetanotherbrowser/yab": {
    "stars": 739,
@@ -20421,8 +20360,8 @@
    "t": "2026-11-08T02:17:51+00:00"
   },
   "gh:yijiejiang/kaogong-school": {
-   "stars": 196,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 203,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:yildiz13158/qwen-3-fp8-x64": {
    "stars": 276,
@@ -20431,6 +20370,10 @@
   "gh:yingyingyan1/dgp": {
    "stars": 113,
    "t": "2026-11-11T02:41:13+00:00"
+  },
+  "gh:yogeshbarbosa/vectorworks-2026-architect": {
+   "stars": 317,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:yolow92/pagesift": {
    "stars": 255,
@@ -20477,8 +20420,8 @@
    "t": "2026-11-13T03:20:54+00:00"
   },
   "gh:ysunyang4/nexus": {
-   "stars": 525,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 527,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:ysunyang4/webagent": {
    "stars": 201,
@@ -20516,13 +20459,13 @@
    "stars": 133,
    "t": "2026-11-13T03:20:54+00:00"
   },
+  "gh:yuri-sethi698/lacerte-tax-2026": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:yusufceng1z/ding": {
    "stars": 455,
    "t": "2026-11-11T02:41:13+00:00"
-  },
-  "gh:ywedai/teachable-figures": {
-   "stars": 212,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:yzytz17/1.5-joint-module": {
    "stars": 184,
@@ -20548,6 +20491,18 @@
    "stars": 213,
    "t": "2026-11-29T03:38:18+00:00"
   },
+  "gh:zainabbozkurt/autocad-lt-2026": {
+   "stars": 322,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:zainabmoreira/burp-suite-pro-2026": {
+   "stars": 313,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:zainlewi359/reason-13-suite": {
+   "stars": 314,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:zane-tv/tiktok-live-temple-rpc": {
    "stars": 220,
    "t": "2026-11-06T03:21:12+00:00"
@@ -20559,6 +20514,10 @@
   "gh:zaxiu88888/issue-rag": {
    "stars": 486,
    "t": "2026-11-21T03:52:40+00:00"
+  },
+  "gh:zaytsevnicholas831/orbstack-pro-2026": {
+   "stars": 315,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:zeekk0/openamika": {
    "stars": 543,
@@ -20583,10 +20542,6 @@
   "gh:zephyr4123/snug": {
    "stars": 986,
    "t": "2026-11-19T04:03:56+00:00"
-  },
-  "gh:zephyr4123/speakmore": {
-   "stars": 176,
-   "t": "2026-11-02T02:19:39+00:00"
   },
   "gh:zero-978/open-source-rts-game-engine": {
    "stars": 1112,
@@ -20636,6 +20591,18 @@
    "stars": 186,
    "t": "2026-11-04T02:58:16+00:00"
   },
+  "gh:zhenglong1992/copernic-desktop-search": {
+   "stars": 318,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:zhu-ellis/loupedeck-ct-software": {
+   "stars": 319,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
+  "gh:zhupriya1989/macrium-reflect-x-pro": {
+   "stars": 311,
+   "t": "2026-12-02T18:07:07+00:00"
+  },
   "gh:zichuanlan/freebie-radar": {
    "stars": 1457,
    "t": "2026-11-18T04:08:04+00:00"
@@ -20657,8 +20624,8 @@
    "t": "2026-11-30T04:05:56+00:00"
   },
   "gh:zizc3/vi-patch": {
-   "stars": 996,
-   "t": "2026-12-01T11:40:20+00:00"
+   "stars": 1091,
+   "t": "2026-12-02T18:07:07+00:00"
   },
   "gh:zju3dv/splatanything": {
    "stars": 219,
